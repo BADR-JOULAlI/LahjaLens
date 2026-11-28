@@ -12,25 +12,20 @@ services:
     environment:
       KAFKA_NODE_ID: 1
       KAFKA_PROCESS_ROLES: broker,controller
-
       KAFKA_LISTENERS: INTERNAL://:29092,EXTERNAL://:9092,CONTROLLER://:9093
       KAFKA_ADVERTISED_LISTENERS: INTERNAL://kafka:29092,EXTERNAL://localhost:9092
-
-      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_CONTROLLER_LISTENER_NAME: CONTROLLER
       KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,INTERNAL:PLAINTEXT,EXTERNAL:PLAINTEXT
       KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
-
       KAFKA_INTER_BROKER_LISTENER_NAME: INTERNAL
-
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
       KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
       KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
       KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
       KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
       KAFKA_NUM_PARTITIONS: 1
-
     volumes:
       - kafka_data:/var/lib/kafka/data
-
     restart: unless-stopped
 
 
@@ -41,27 +36,24 @@ services:
     image: apache/spark:3.5.7
     container_name: lahjalens-spark-master
     hostname: spark-master
-
     command: >
       bash -lc "/opt/spark/sbin/start-master.sh &&
       tail -f /dev/null"
-
     ports:
       - "7077:7077"
       - "8083:8080"
-
     environment:
       SPARK_NO_DAEMONIZE: "true"
       SPARK_MASTER_HOST: spark-master
       SPARK_MASTER_PORT: 7077
       SPARK_MASTER_WEBUI_PORT: 8080
-
+      KAFKA_BOOTSTRAP_SERVERS: kafka:29092
     volumes:
       - spark_master_logs:/opt/spark/logs
       - ./data:/opt/lahjalens/data
       - ./src:/opt/lahjalens/src
       - ./scripts:/opt/lahjalens/scripts
-
+      - ./notebooks:/opt/lahjalens/notebooks:ro
     restart: unless-stopped
 
 
@@ -86,9 +78,9 @@ services:
     environment:
       SPARK_NO_DAEMONIZE: "true"
       SPARK_WORKER_WEBUI_PORT: 8081
-      SPARK_WORKER_CORES: 1
-      SPARK_WORKER_MEMORY: 1g
-
+      SPARK_WORKER_CORES: 2
+      SPARK_WORKER_MEMORY: 2g
+      KAFKA_BOOTSTRAP_SERVERS: kafka:29092
     volumes:
       - spark_worker_1_logs:/opt/spark/logs
       - ./data:/opt/lahjalens/data
@@ -119,9 +111,9 @@ services:
     environment:
       SPARK_NO_DAEMONIZE: "true"
       SPARK_WORKER_WEBUI_PORT: 8081
-      SPARK_WORKER_CORES: 1
-      SPARK_WORKER_MEMORY: 1g
-
+      SPARK_WORKER_CORES: 2
+      SPARK_WORKER_MEMORY: 2g
+      KAFKA_BOOTSTRAP_SERVERS: kafka:29092
     volumes:
       - spark_worker_2_logs:/opt/spark/logs
       - ./data:/opt/lahjalens/data
@@ -256,10 +248,57 @@ services:
 
     restart: unless-stopped
 
+  warehouse-loader:
+    build:
+      context: .
+      dockerfile: Dockerfile.warehouse
+    container_name: lahjalens-warehouse-loader
+    hostname: warehouse-loader
+    depends_on:
+      postgres:
+        condition: service_healthy
+      spark-master:
+        condition: service_started
+      spark-worker-1:
+        condition: service_started
+      spark-worker-2:
+        condition: service_started
+    environment:
+      PYTHONPATH: /opt/lahjalens
+      SPARK_MASTER_URL: spark://spark-master:7077
+      SPARK_DRIVER_HOST: warehouse-loader
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: lahjalens_db
+      POSTGRES_USER: lahja_user
+      POSTGRES_PASSWORD: change_me
+      WAREHOUSE_BATCH_SIZE: 500
+    volumes:
+      - ./src:/opt/lahjalens/src:ro
+    command: bash -lc "tail -f /dev/null"
+    restart: unless-stopped
 
-# ==========================================
-# VOLUMES PERSISTANTS
-# ==========================================
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile.dashboard
+    container_name: lahjalens-dashboard
+    hostname: dashboard
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: lahjalens_db
+      POSTGRES_USER: lahja_user
+      POSTGRES_PASSWORD: change_me
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./apps:/opt/lahjalens/apps:ro
+    restart: unless-stopped
+
 volumes:
   kafka_data:
   spark_master_logs:
