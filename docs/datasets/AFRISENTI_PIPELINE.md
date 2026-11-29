@@ -46,9 +46,11 @@ Chaque fichier propre contient :
 | `language` | `darija` |
 | `cleaning_version` | version de la transformation |
 
-Le fichier `audit.json` est la preuve de la préparation. Les données restent
-locales et ignorées par Git tant que l'équipe n'a pas décidé comment les
-redistribuer conformément à la licence.
+Le fichier `audit.json` et le manifeste brut conservent la provenance et les
+empreintes. Les splits bruts et nettoyés `ary` sont partagés dans le dépôt sous
+la licence CC BY 4.0 indiquée par la source. Conserver l'attribution et citer
+les travaux AfriSenti indiqués dans le manifeste et dans le README de la source.
+Le notebook 01 peut régénérer les fichiers nettoyés à partir des TSV partagés.
 
 ## Notebooks d'entraînement Spark ML
 

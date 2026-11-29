@@ -81,6 +81,12 @@ Le sentiment et le thème à annoter restent vides ; la rubrique de l’article 
 
 Voir le [guide du premier TP](docs/datasets/HESPRESS_GUIDE.md), le [rapport d’audit](docs/datasets/HESPRESS_AUDIT.md) et le [choix des datasets](docs/datasets/DATASET_DECISION.md).
 
+## Datasets du modèle de sentiment
+
+Les splits marocains `ary` d’AfriSenti et leurs versions nettoyées sont partagés dans le dépôt avec leurs manifestes et empreintes. La licence source déclarée est CC BY 4.0; conserver l’attribution et la citation décrites dans le [guide de préparation](docs/datasets/AFRISENTI_PIPELINE.md).
+
+MAC est référencé comme sous-module depuis son dépôt officiel, afin que l’équipe puisse récupérer la version exacte sans recopier les fichiers dans LahjaLens. Après le clone, initialiser le sous-module avec `git submodule update --init --recursive`. Voir le [guide de partage des datasets](docs/datasets/DATASET_SHARING.md) pour les étapes complètes et les conditions d’utilisation.
+
 ## Premier replay Kafka
 
 Pour comprendre le flux de bout en bout, le [TP notebook Kafka → Bronze → Silver](notebooks/09_streaming_bronze_silver_tp.ipynb) déroule le contrat d’événement, l’ingestion, la validation, le nettoyage et la déduplication avec des messages de démonstration.

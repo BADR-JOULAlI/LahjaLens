@@ -1,0 +1,26 @@
+{
+  "dataset": "AfriSenti",
+  "version": "v1",
+  "language": "Moroccan Arabic / Darija",
+  "source_repository": "https://github.com/afrisenti-semeval/afrisent-semeval-2023",
+  "source_ref": "main/data/ary",
+  "license": "CC BY 4.0",
+  "downloaded_at": "2026-11-14T20:44:58.478251Z",
+  "files": {
+    "train.tsv": {
+      "url": "https://raw.githubusercontent.com/afrisenti-semeval/afrisent-semeval-2023/main/data/ary/train.tsv",
+      "bytes": 687247,
+      "sha256": "9cf4e642bd8425e506192c161e22498e4867c7cc9814ea5bae7e2182b87c9c2b"
+    },
+    "dev.tsv": {
+      "url": "https://raw.githubusercontent.com/afrisenti-semeval/afrisent-semeval-2023/main/data/ary/dev.tsv",
+      "bytes": 61883,
+      "sha256": "03c4b5612080aeb7011b2d893504ccd6cd0d0aca329dd3ba34ba7defc170cd60"
+    },
+    "test.tsv": {
+      "url": "https://raw.githubusercontent.com/afrisenti-semeval/afrisent-semeval-2023/main/data/ary/test.tsv",
+      "bytes": 327325,
+      "sha256": "1bef08f24090d001c7443c9a90781609901608361dd9a3f8a93dbf3fa68a2417"
+    }
+  }
+}

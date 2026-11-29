@@ -2,3 +2,5 @@
 # Les empreintes SHA-256 doivent être identiques sur Windows et Linux.
 data/raw/hespress/v1/*.csv -text
 data/processed/hespress/comments_sample.csv -text
+data/raw/afrisenti/v1/*.tsv -text
+data/processed/afrisenti/v1/*.csv -text

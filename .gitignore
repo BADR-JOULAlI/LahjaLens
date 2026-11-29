@@ -56,11 +56,34 @@ data/raw/hespress/v1/*
 !data/raw/hespress/v1/manifest.json
 !data/raw/hespress/v1/source_metadata_20261028T213518299311Z.json
 
+# AfriSenti `ary` source splits and cleaned, versioned training splits.
+!data/raw/afrisenti/
+data/raw/afrisenti/*
+!data/raw/afrisenti/v1/
+data/raw/afrisenti/v1/*
+!data/raw/afrisenti/v1/train.tsv
+!data/raw/afrisenti/v1/dev.tsv
+!data/raw/afrisenti/v1/test.tsv
+!data/raw/afrisenti/v1/manifest.json
+
+# MAC is referenced as an upstream Git submodule, not mirrored into this repo.
+!data/raw/mac/
+data/raw/mac/*
+!data/raw/mac/source/
+
 # Annotations individuelles et sorties locales ; échantillon initial partagé.
 data/annotated/*
 !data/annotated/.gitkeep
 data/processed/*
 !data/processed/.gitkeep
+!data/processed/afrisenti/
+data/processed/afrisenti/*
+!data/processed/afrisenti/v1/
+data/processed/afrisenti/v1/*
+!data/processed/afrisenti/v1/audit.json
+!data/processed/afrisenti/v1/train.csv
+!data/processed/afrisenti/v1/dev.csv
+!data/processed/afrisenti/v1/test.csv
 !data/processed/hespress/
 data/processed/hespress/*
 !data/processed/hespress/comments_sample.csv
