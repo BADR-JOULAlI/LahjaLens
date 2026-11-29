@@ -2,9 +2,13 @@
 
 ## Objectif
 
-Lire 100 commentaires réels de l'échantillon préparé et les publier dans le topic `comments.raw`. Le lot alterne les catégories : 20 commentaires pour politique, économie, société, sport et art et culture lorsque chaque catégorie dispose de suffisamment de lignes.
+Le parcours pédagogique principal est le notebook [10_hespress_kafka_replay_tp.ipynb](../notebooks/10_hespress_kafka_replay_tp.ipynb). Il lit l'échantillon Hespress avec Spark, valide les contrats, sélectionne un lot équilibré et vérifie la publication dans Kafka. Son Run All utilise un topic de démonstration unique afin de ne pas ajouter de données au topic partagé `comments.raw`.
 
-Le programme est `src/streaming/producer.py`. Il s'exécute depuis la racine avec `python -m src.streaming.producer`.
+L'ancien producteur CLI reste disponible pour les replays opérationnels et les tests unitaires décrits plus bas.
+
+Le notebook publie dix commentaires réels, deux par rubrique, dans un topic isolé. Le producteur CLI historique présenté plus bas peut publier jusqu'à 100 commentaires dans le topic partagé `comments.raw`, avec alternance des cinq rubriques.
+
+Mode CLI historique : le programme `src/streaming/producer.py` s'exécute depuis la racine avec `python -m src.streaming.producer`.
 
 ## Ce que fait le producteur
 

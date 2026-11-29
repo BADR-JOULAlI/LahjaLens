@@ -143,7 +143,7 @@ Pour vérifier le contrat et les protections du téléchargement :
 python -m unittest discover -s tests -p "test_*.py" -v
 ```
 
-Le producteur Kafka est disponible dans `src/streaming/producer.py`. Il lit l'échantillon, sélectionne un lot équilibré de 100 commentaires, conserve les identifiants stables et convertit les dates inconnues en `null`. Son mode `--dry-run` fonctionne sans Kafka. Le [TP Kafka](../KAFKA_TP.md) explique la validation et l'envoi réel dans `comments.raw`.
+Le [notebook Kafka Hespress](../../notebooks/10_hespress_kafka_replay_tp.ipynb) montre la lecture, la validation et l'envoi équilibré d'un petit lot vers un topic de démonstration isolé. Le producteur CLI `src/streaming/producer.py` reste disponible pour les replays opérationnels. Le [TP Kafka](../KAFKA_TP.md) détaille les deux parcours.
 
 L'équipe peut en parallèle examiner quelques commentaires, définir les règles d'annotation et annoter un petit lot commun.
 

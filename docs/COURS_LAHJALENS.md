@@ -944,10 +944,10 @@ docker compose exec kafka /opt/kafka/bin/kafka-console-consumer.sh --bootstrap-s
 Dans un deuxième terminal, envoyer réellement le lot :
 
 ```powershell
-python -m src.streaming.producer --limit 100 --delay 0.2
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\Invoke-SparkNotebook.ps1 -Notebook 'notebooks/10_hespress_kafka_replay_tp.ipynb'
 ```
 
-Observer les confirmations du producteur et les messages du consommateur. `Ctrl+C` arrête ce dernier. Un nouveau lancement du producteur rejoue les identifiants ; les offsets et les heures d'envoi peuvent changer.
+Observer dans le résumé le nom du topic de démonstration, les 10 événements publiés et leurs offsets Kafka. Le notebook utilise un nouveau topic isolé à chaque exécution.
 
 Question : pourquoi un deuxième envoi de 100 messages ne correspond-il pas nécessairement à 100 nouveaux commentaires distincts ?
 
