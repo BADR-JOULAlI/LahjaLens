@@ -2,7 +2,7 @@
 
 Plateforme de Big Data Analytics dédiée à l’analyse automatique des commentaires marocains en darija, arabe et français.
 
-![Architecture LahjaLens](docs/architecture.png)
+![Architecture LahjaLens — Pipeline Big Data et Machine Learning](docs/architecture-mvp.png)
 
 ## Architecture
 
@@ -83,13 +83,17 @@ Voir le [guide du premier TP](docs/datasets/HESPRESS_GUIDE.md), le [rapport d’
 
 ## Premier replay Kafka
 
-Valider un lot équilibré de 100 commentaires sans connexion Kafka :
+Pour comprendre le flux de bout en bout, le [TP notebook Kafka → Bronze → Silver](notebooks/09_streaming_bronze_silver_tp.ipynb) déroule le contrat d’événement, l’ingestion, la validation, le nettoyage et la déduplication avec des messages de démonstration.
+
+Pour rejouer les commentaires Hespress pas à pas, suivre le [TP notebook Hespress → Kafka](notebooks/10_hespress_kafka_replay_tp.ipynb). Il valide le CSV, sélectionne deux commentaires par rubrique et publie dans un topic de démonstration isolé.
+
+Mode CLI historique — valider un lot équilibré de 100 commentaires sans connexion Kafka :
 
 ```powershell
 python -m src.streaming.producer --dry-run --limit 100
 ```
 
-Avec le client `kafka-python-ng` installé, Kafka démarré et le topic `comments.raw` créé :
+Pour un envoi opérationnel avec le CLI, installer `kafka-python-ng`, démarrer Kafka et créer `comments.raw` :
 
 ```powershell
 python -m src.streaming.producer --limit 100 --delay 0.2
