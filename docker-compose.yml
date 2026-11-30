@@ -44,7 +44,7 @@ services:
       - spark_master_logs:/opt/spark/logs
       - ./data:/opt/lahjalens/data
       - ./src:/opt/lahjalens/src:ro
-      - ./notebooks:/opt/lahjalens/notebooks:ro
+      - ./notebooks:/opt/lahjalens/notebooks:rw
     restart: unless-stopped
 
   spark-worker-1:
