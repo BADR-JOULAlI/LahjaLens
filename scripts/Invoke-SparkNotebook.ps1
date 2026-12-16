@@ -128,6 +128,18 @@ finally:
 '@
 
 $previousEncoding = $OutputEncoding
+$edaOptions = @()
+foreach ($name in @(
+    'LAHJALENS_EDA_MODE',
+    'LAHJALENS_EDA_SILVER_PATH',
+    'LAHJALENS_EDA_REPLAY_START',
+    'LAHJALENS_EDA_REPLAY_END'
+)) {
+    $value = [Environment]::GetEnvironmentVariable($name)
+    if ($value) {
+        $edaOptions += @('--env', "$name=$value")
+    }
+}
 Push-Location $projectRoot
 try {
     $OutputEncoding = New-Object System.Text.UTF8Encoding $false
@@ -137,7 +149,7 @@ try {
     $bootstrap | & $dockerExe compose exec -T `
         --env PYTHONPATH=/tmp/lahjalens-python:/opt/spark/python:/opt/spark/python/lib/py4j-0.10.9.7-src.zip `
         --env SPARK_HOME=/opt/spark `
-        spark-master python3 - $containerNotebook $mode $persistMode
+        @edaOptions spark-master python3 - $containerNotebook $mode $persistMode
     if ($LASTEXITCODE -ne 0) {
         throw "Notebook failed (exit $LASTEXITCODE). Check Docker services and NumPy availability."
     }

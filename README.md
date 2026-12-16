@@ -87,6 +87,23 @@ Les splits marocains `ary` d’AfriSenti et leurs versions nettoyées sont parta
 
 MAC est référencé comme sous-module depuis son dépôt officiel, afin que l’équipe puisse récupérer la version exacte sans recopier les fichiers dans LahjaLens. Après le clone, initialiser le sous-module avec `git submodule update --init --recursive`. Voir le [guide de partage des datasets](docs/datasets/DATASET_SHARING.md) pour les étapes complètes et les conditions d’utilisation.
 
+## Analyse exploratoire Hespress
+
+Le [notebook EDA](notebooks/analyse_exploratoire_donnees.ipynb) lit par défaut les cinq CSV de commentaires Hespress v1. Il décrit le corpus complet et mesure les doublons. La suppression des doublons relève du traitement Bronze → Silver. L’échantillon de 1 000 commentaires sert aux essais et à l’annotation.
+
+```powershell
+.\scripts\Invoke-SparkNotebook.ps1 -Notebook notebooks/analyse_exploratoire_donnees.ipynb
+```
+
+Pour analyser un corpus déjà préparé, définir `LAHJALENS_EDA_MODE=silver` et `LAHJALENS_EDA_SILVER_PATH` dans l’environnement avant de lancer la même commande. Le contrat des colonnes figure dans le notebook. Le mode `sample` vérifie la correspondance de chaque commentaire avant de lire son score dans le corpus brut.
+
+Pour analyser les résultats d’un replay Kafka, lancer la commande après la production du lot Silver. Par défaut, le mode `replay` lit `hdfs://namenode:9000/data/lahjalens/silver/comments/deduplicated`. Le chemin peut être remplacé par `LAHJALENS_EDA_SILVER_PATH`. Pour restreindre l’analyse à une fenêtre de rejeu, définir ensemble `LAHJALENS_EDA_REPLAY_START` et `LAHJALENS_EDA_REPLAY_END` au format ISO 8601 avec fuseau. Le début est inclus et la fin est exclue.
+
+```powershell
+$env:LAHJALENS_EDA_MODE = 'replay'
+.\scripts\Invoke-SparkNotebook.ps1 -Notebook notebooks/analyse_exploratoire_donnees.ipynb
+```
+
 ## Premier replay Kafka
 
 Pour comprendre le flux de bout en bout, le [TP notebook Kafka → Bronze → Silver](notebooks/09_streaming_bronze_silver_tp.ipynb) déroule le contrat d’événement, l’ingestion, la validation, le nettoyage et la déduplication avec des messages de démonstration.

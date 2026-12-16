@@ -10,6 +10,7 @@ __pycache__/
 *.egg-info/
 dist/
 build/
+.pytest_cache/
 
 # Spark, Checkpoints & Métadonnées
 checkpoint/
@@ -35,7 +36,8 @@ volumes/
 # IDE & Editeurs
 .vscode/
 .idea/
-
+#  rapport
+rapports/
 # Données brutes locales, sauf le corpus Hespress v1 partagé.
 data/raw/*
 !data/raw/.gitkeep
@@ -87,3 +89,5 @@ data/processed/afrisenti/v1/*
 !data/processed/hespress/
 data/processed/hespress/*
 !data/processed/hespress/comments_sample.csv
+# test
+tests/

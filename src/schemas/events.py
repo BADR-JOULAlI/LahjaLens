@@ -1,3 +1,4 @@
+
 """Contrats et validation des événements de commentaires LahjaLens.
 
 Ce module ne dépend que de la bibliothèque standard Python afin de rester
@@ -41,10 +42,12 @@ def _require_text(payload: Mapping[str, Any], field_name: str) -> str:
     """Retourne un champ texte obligatoire après validation."""
 
     value = payload.get(field_name)
+
     if not isinstance(value, str) or not value.strip():
         raise EventValidationError(
             f"Le champ '{field_name}' doit être une chaîne non vide."
         )
+
     return value.strip()
 
 
@@ -73,7 +76,7 @@ def _validate_datetime(value: Any, field_name: str) -> None:
 
 
 def _parse_datetime(value: Any, field_name: str) -> datetime:
-    """Convertit une date ISO-8601 en datetime UTC."""
+    """Convertit une date ISO-8601 avec fuseau en datetime UTC."""
 
     if not isinstance(value, str) or not value.strip():
         raise EventValidationError(
@@ -81,6 +84,7 @@ def _parse_datetime(value: Any, field_name: str) -> datetime:
         )
 
     normalized_value = value.strip().replace("Z", "+00:00")
+
     try:
         parsed = datetime.fromisoformat(normalized_value)
     except ValueError as error:
@@ -110,15 +114,31 @@ def _parse_language(value: Any) -> Language:
     """Convertit une valeur en langue du contrat."""
 
     if not isinstance(value, str):
-        raise EventValidationError("Le champ 'language' doit être une chaîne.")
+        raise EventValidationError(
+            "Le champ 'language' doit être une chaîne."
+        )
 
     try:
         return Language(value.strip().lower())
     except ValueError as error:
-        allowed_values = ", ".join(language.value for language in Language)
+        allowed_values = ", ".join(
+            language.value for language in Language
+        )
         raise EventValidationError(
-            f"Langue invalide : {value!r}. Valeurs admises : {allowed_values}."
+            f"Langue invalide : {value!r}. "
+            f"Valeurs admises : {allowed_values}."
         ) from error
+
+
+def _format_datetime(value: datetime | None) -> str | None:
+    """Sérialise une date en UTC au format ISO-8601."""
+
+    if value is None:
+        return None
+
+    return value.astimezone(timezone.utc).isoformat().replace(
+        "+00:00", "Z"
+    )
 
 
 @dataclass(frozen=True, slots=True)
@@ -148,10 +168,11 @@ class CommentEvent:
     replay_time: datetime | None = None
 
     def __post_init__(self) -> None:
-        """Vérifie les invariants de l'événement après sa construction."""
+        """Vérifie les invariants de l'événement."""
 
         for field_name in ("event_id", "comment_text", "source"):
             value = getattr(self, field_name)
+
             if not isinstance(value, str) or not value.strip():
                 raise EventValidationError(
                     f"Le champ '{field_name}' doit être une chaîne non vide."
@@ -195,7 +216,9 @@ class CommentEvent:
         """Construit un événement à partir d'un mapping JSON-compatible."""
 
         if not isinstance(payload, Mapping):
-            raise EventValidationError("L'événement doit être un objet JSON.")
+            raise EventValidationError(
+                "L'événement doit être un objet JSON."
+            )
 
         return cls(
             event_id=_require_text(payload, "event_id"),
@@ -255,9 +278,12 @@ class LabeledComment:
         """Construit un commentaire annoté à partir d'un mapping."""
 
         if not isinstance(payload, Mapping):
-            raise EventValidationError("Le commentaire annoté doit être un objet.")
+            raise EventValidationError(
+                "Le commentaire annoté doit être un objet."
+            )
 
         raw_sentiment = payload.get("sentiment")
+
         if not isinstance(raw_sentiment, str):
             raise EventValidationError(
                 "Le champ 'sentiment' doit être une chaîne."
@@ -266,7 +292,9 @@ class LabeledComment:
         try:
             sentiment = Sentiment(raw_sentiment.strip().lower())
         except ValueError as error:
-            allowed_values = ", ".join(label.value for label in Sentiment)
+            allowed_values = ", ".join(
+                label.value for label in Sentiment
+            )
             raise EventValidationError(
                 f"Sentiment invalide : {raw_sentiment!r}. "
                 f"Valeurs admises : {allowed_values}."
@@ -280,7 +308,7 @@ class LabeledComment:
         )
 
     def to_mapping(self) -> dict[str, str]:
-        """Sérialise le commentaire annoté dans le contrat JSON."""
+        """Sérialise le commentaire annoté."""
 
         return {
             "comment_text": self.comment_text,
