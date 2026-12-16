@@ -130,6 +130,44 @@ Après l’inférence E2, le flux Gold peut être chargé dans PostgreSQL puis c
 dans **LahjaLens Analytics** avec Streamlit et Plotly. Les commandes et les
 contrats sont documentés dans [WAREHOUSE_DASHBOARD.md](docs/WAREHOUSE_DASHBOARD.md).
 
+## Inférence Kafka en temps réel
+
+Le job [`kafka_to_postgres.py`](src/streaming/kafka_to_postgres.py) lit les commentaires du topic `comments.raw`, applique le modèle de sentiment sauvegardé dans HDFS et écrit les prédictions dans PostgreSQL. La page **Data Explorer** de Streamlit actualise le tableau toutes les cinq secondes.
+
+### Prérequis
+
+- Le cluster Docker Compose `lahjalens` est démarré, avec Kafka, HDFS, Spark, PostgreSQL, `warehouse-loader` et `dashboard`.
+- Le topic `comments.raw` existe et le [schéma PostgreSQL](src/warehouse/schema.sql) est initialisé.
+- Le modèle est disponible dans `hdfs://namenode:9000/data/lahjalens/models/sentiment/best_model`. Pour le régénérer, suivre le [rapport ML](docs/ml-report.md#7-reproduire-lentraînement-sur-le-cluster-spark).
+
+### Lancer le job
+
+Depuis la racine du dépôt, exécuter cette commande dans PowerShell.
+
+```powershell
+docker compose -p lahjalens exec -T --user spark `
+  -e KAFKA_BOOTSTRAP_SERVERS=kafka:29092 `
+  -e PYTHONPATH=/opt/lahjalens `
+  warehouse-loader /opt/spark/bin/spark-submit `
+  --master spark://spark-master:7077 `
+  --conf spark.driver.host=warehouse-loader `
+  --conf spark.driver.bindAddress=0.0.0.0 `
+  --conf spark.cores.max=2 `
+  --conf spark.executor.memory=1g `
+  --conf spark.jars.ivy=/tmp/lahjalens-ivy-spark `
+  --packages org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.7 `
+  --exclude-packages 'org.apache.hadoop:hadoop-client-api,org.apache.hadoop:hadoop-client-runtime' `
+  /opt/lahjalens/src/streaming/kafka_to_postgres.py
+```
+
+L’utilisateur `spark` possède les droits d’écriture nécessaires pour le checkpoint HDFS. Les exclusions Hadoop permettent de réutiliser les JAR déjà présents dans l’image Spark tout en chargeant le connecteur Kafka.
+
+### Vérifier le flux et la reprise
+
+Attendre le message `Flux actif : comments.raw -> PostgreSQL`, puis publier un nouveau commentaire depuis un deuxième terminal. Au premier lancement sans checkpoint, le job commence à la fin du topic (`latest`). Après le message `predictions ecrites`, vérifier la prédiction dans `lahjalens.v_latest_predictions` et dans **Data Explorer** à l’adresse `http://localhost:8501`.
+
+Le checkpoint par défaut est `hdfs://namenode:9000/data/lahjalens/checkpoints/kafka-sentiment-v1`. Pour tester la reprise, arrêter le job avec `Ctrl+C`, publier un nouvel événement pendant l’arrêt, puis relancer la même commande. Spark reprend à partir des offsets enregistrés. Si un événement déjà traité est republié, vérifier dans `lahjalens.sentiment_predictions` qu’il reste une seule ligne pour cet événement, ce flux et cette version du modèle.
+
 ---
 
 # Conventions de développement
