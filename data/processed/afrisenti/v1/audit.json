@@ -1,0 +1,52 @@
+{
+  "created_at": "2026-11-14T20:47:33.556904Z",
+  "dataset": "AfriSenti",
+  "version": "v1",
+  "license": "CC BY 4.0",
+  "cleaning": [
+    "UTF-8 BOM handling",
+    "Unicode NFKC",
+    "control/format character removal",
+    "whitespace normalization"
+  ],
+  "label_mapping": {
+    "negative": 0,
+    "neutral": 1,
+    "positive": 2
+  },
+  "official_splits_preserved": true,
+  "removed_rows": {
+    "dev_overlaps_previous_split": 2,
+    "train_duplicate": 20
+  },
+  "splits": {
+    "train": {
+      "rows": 5563,
+      "labels": {
+        "negative": 1657,
+        "neutral": 2161,
+        "positive": 1745
+      },
+      "sha256": "9c8d010b25c65be7dd030aea538b36840f9fb03c2d82587832da5fa823391343"
+    },
+    "dev": {
+      "rows": 492,
+      "labels": {
+        "negative": 138,
+        "neutral": 189,
+        "positive": 165
+      },
+      "sha256": "8edf87f07cd43e1b0928ea3a493990dbf12a1b0126e14ee7169a0cb7a5af40c2"
+    },
+    "test": {
+      "rows": 2961,
+      "labels": {
+        "negative": 850,
+        "neutral": 967,
+        "positive": 1144
+      },
+      "sha256": "792e0010e8b3c40052b730367a0e26412a00cdb865b42dbb7f45f80497e55a5b"
+    }
+  },
+  "warning": "AfriSenti is a sentiment corpus; it does not provide Hespress article topics."
+}

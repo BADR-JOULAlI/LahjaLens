@@ -1,0 +1,493 @@
+record_id,comment_text,sentiment,label,source_dataset,source_split,language,cleaning_version
+afrisenti:ary:dev:0e9159f9ededf68c,أتمنى أن تكون رأيت السي بنكيران صور السيارات الفارهة للجماعات على الفايسبوك وتعليق المواطنين.... هذا في وقت تنادون بارشاد النفقات ورفعتم الدعم عن الشعب صندوق المقاصة....والله مابقينا فاهمين والو....!!!!!!!',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:75b6180c2527eabb,لماذا لا يتم اقتطاع من رواتب البرلمانيين و الوزراء و الذين يتمتعون بتقاعد سمين مدى الحياة على حساب المواظن المقهور هم اولا بلاصلاح و تخفيض الاجورهم,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b95123b9a6ef4ee2,ارا ماطبلو ضد بنكيران . القافلة تسير والكلاب تنبح,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:63645176bd05fbc3,tfarejto f cinema aflam w series espania niveau tala3,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:3fac9e8164c5a7a6,a khoya ana eli ghanda ntaher meli 7izb el balada and rij3iya rbeh,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:5383ff1371010ad5,"ها باش سالات جلسة مناقشة قرار حكومة إسبانيا بدعم مبادرة الحكم الذاتي المغربية فـ “الكونگريسو”,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f724601d700edcd9,"ضربة صحيحة.. بوليس العيون شدو مرا مدوزة أكثر من 11 كيلو ديال الحشيش فالكار,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:33d8d6e622c3d75d,men rah thetté flblack list o o o,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:45077359e8a9cb0b,ya 5ti ra7mo sohila wach ma3yitoch ana maghribiya hadik rah fans hanan 7ram 3likom ihab o sohila rahom 2 mrad,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:ac4e641e7e863ce0,لا البام ولا العدالة فيهم الخير الحزب الثالث هو الامل لا تفوتوا الفرصة صوتوا لى منيب,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1330806948300009,"قواعد جوية مغربية واجدة لاستقبال طيارات “إف-16 – بلوك 72” الأمريكية,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:af25b76b81dd4609,ahlen toni momkin ta3mel li follow,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:48a3ca6e7c97e6be,lhanane cadeaux hadak lbanda rose li diman katlbas hit katbghi hanan bzaf khaiw nas fhalhom ou diwha ghir fhanan,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:9d33eda2d3b3a3c0,fin makan se7 w sérieux ana m3ak la3b,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4dfc5eb6ba662055,okhti nabila badna li9a m3a btisam,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:dd18e1ff2c822a5f,"فهاد رمضان.. حجز وإتلاف 245 طن من المواد بيريمي وأكثر من 3000 مخالفة على هادشي مشات للقضاء,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:87030463c70f6752,akhir mera nmchi l chi 9ehwa mn ghir smiley w la perla de qatar,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a03aa41b8cd5b12b,أكبر المنافقين الذين يشهد عنهم تاريخ البشرية هو بنعبدالله صاحب مصلحة بامتياز كبير ولايمكن أن بنكيران ليس على علم,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:99bffb567dd4a273,o maghribiyat 3aa9o daba rabdaw insssahbouuu mn 3andou,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d96b98b8eec07548,معك بنكيران و سأصوت عليك وخا ماوفيتيش بجميع وعودك و لكن على الأقل ماكتشفرش فلوس الشعب',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:e6ff63927779ea76,dinmk ana ach drt lik 😒 9ji hada li katba 3lih tweet b3da 😂😂😂,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:079c7f4211d8a406,ya rbi ameenkol 3am o nti bi alf kheer,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:6418b630e728152f,mzyan chhkon had oumniya hit ana oumnia machi oumniya,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:73671e2f9cf08d83,الحمل تقيل بعد من السياسة انت لست عمر,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1f7813308622e784,كل سنه وانت بالف خير يا عمري سنه سعيده عليك يارب وعالاهل وعالامه الاسلاميه جميعا سنه نجاح أكتر ليك بصحه وسعاده يااارب',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:e5585bf690880619,باش خربها؟ تنتحداك تثبث ليا أن بنكيران رجل فاسد أكل أموال البلاد....,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:869d1fe80a2e7bfd,lala 3nda liya d3mha fananin w memtilinw zidi fanza men koul l3rab,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:296b612c833768a5,"نظام سكيزو.. تبون بدا كيتبحلس على ماكرون وزاوكَو عاوتاني باش يلقى حل للأزمة بين فرنسا والدزاير,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:2c6626610cebb925,tfou 3la 3ahira fiha doud salat m3a chamkar ou daba m3a 3abas,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:ec8cdf4e4b9d4db8,😍😍😍ما في اجمل من اني ارجع من مدرستي وشوف صورتك واسمع اغانيكي نجوى😍😍❤ ما في أروع منك الله يخليلي ياكي😘 ومسا النور',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:0a4421287d1400b2,ma dakhlouch tag btissam fel mawadi3 siyasiya li ano fanzha machi gher mgharba ma 3endoum dakhl fel mawdou3,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:0ee842f8a682c554,هنا يتظح جليا اننا لسنا بخير امه اخرجت للناس تدعو بالمعروف والنهي عن المنكر كما يدعي البعض. كيف نكون كذالك ونحن نترك اخوان لنا في هذه الحاله المئساويه. لا ابدا ثم لا ابدا. والسلام',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:7de2943aed52de8d,"متابعة جديدة دارها قاضي التحقيق للبرلماني البابور تتعلق بشكاية “لاسمير” لي نصب عليها ف24 مليار,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c1788e7e65d8ecbd,hanane diri follow lradwan diri aham molahin flmaghrib fi insta ou nachti insta dyalak btsawar bomba li anak 9ortasa machala,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:41dc57b7ace61d56,كلام جميل ومنطقي ....',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1514ddb7ccdbcfef,hanonaa rak charftina o dima maghrb o bka tghani aghani maghribiya afaaak slm ala rapho,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:2bd29ff5caefb82f,"المعارضة فالبرلمان بغات وزير الفلاحة يجاوب كيفاش بلادنا تعاملات مع الحرب الروسية الاوكرانية لي كتهدد الأمن الغدائي للمغاربة بسبب القمح,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:14ca795762f328f1,لكن الخرايري المحكور سيصوت على بوتبليقة حيا او ميتا',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c131a91dfcab9c4b,كيما محنتينا فهاد البرد الله يجعل ربي يمحنك ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:bf713e0b82c46bb2,مع من نحن !!! مخلوقات غريبة',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:95197cdd7806dbc0,اللهم صيبا نافعا.. نقول بعده : مطرنا و الحمد لله',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d1d6f41fc56db9ae,احسن كلام',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f0e2a3551e250c7b,"جراح تجميل مشهور وأطباء آخرين عند الـ”BNPJ”.. والقضية فيها ريحة الاحتيال والنصب بسمية الخير والإحسان,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:7fd56d641c65f119,hhhhh ana hadi chi 20 d9i9a bach chthaa 350 llahooma bariik,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:3271789a572cf311,بنكيران ضد المفسدين والحاقيدين,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:e1ec7b4a2e6edf60,bsa7to khalih maghroro 7na 3ajbna haka siri khabti rasak f l7it ya tafhin tfo 3likom t7bo ghir waskh,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1248d2272a79f237,oui mes southa zwin o 9wiy makaya3tiwhash agani tarabiya litli9 bsoutha,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:07bf8ca684ad4679,w aslan hanane flyoum 9abl lakhir wrat l rapha lposte li hat abdo o 3n9ha 9aliha i love u o galt lih ilove u 2,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4b325a58b93ddf1c,"تفكيك أتوليي سري لصناعة الفلايك فمنطقة “امليلي” جنوب الداخلة,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:9a79fcb976eabc2f,😂😂😂😂😂😂 ya raaaab 🙏 bas ana 3andi liste twila mesh bas huwa 🚶 hbiiba dyali nti rebi ykhalik a khtito💙,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:5659e8e04e3e8ec3,الله أكبر الله أكبر تقبل الله صيامكم الأصدقاء و بالصحة فطوركم day_8,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d140fb7d850df4ac,wach hada mojrim hakiki,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b835f3d44a903e3c,l mohim dima mas,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a877cd2fd97c5dee,chi wa7d fa9d l2amal aslan tanmchi lkorea onchrihom kamline😂,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:2a5b83e33d78cb2e,شكرا للمجهود ',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:0efb0bb98cd1b95a,"خاص. الأستاذة كريملي مولات دراسة “الهشاشة الصحية عند عاملات الجنس فالمغرب” فحوار مع “كَود”: ماشي معقول تحرم هاد الفئة من الحقوق ديالها ومن إنسانيتها وخاص ضمان رعايتها الصحية وهاد الخدمة متحكمة فيها المعايير التجارية,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:26d179215096fc5d,hahahaha exactement ana yahoo sala m3aya,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:98e7f57aa095271c,la daba homa li ghadi ykhtaro hna khas nsd3ohom b smit ibtissam,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:66261c6ec0e958f5,"خاص. الشخص اللي دخل فمواجهات مع البوليس فسيدي بنور داوه لجناح الأمراض العقلية فصبيطار إبن رشد,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:49ae4726e218b90d,"عاجل. البوليس فسيدي بنور خدم السلاح باش يشد متطرف عندو سوابق فقضايا الإرهاب وها فاش متورط,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:aac2d3c2fb421db0,"تنا تصيدت فيكم المرة الاولى انشاء الله ماباقيش نعاود""""'",negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a62c2aa0cff16f5e,المغرب في صحرائه الى ان يُنفخ في الصور. و هل المسيرة الخضراء ستذهب هباءا كلا و مليون كلا. فلو انتهت السبل الديبلوماسية يبقى الشعب المغربي و جيشه قادرين على حماية بلادنا. و اللي ما عجبوش الحال فليدهب الى تندوف او الزازاير، حيث الطوابير و الجوع و العطش.و من اراد السلم و الاستقرار مثل كاتب المقال فهو معزز مكرم بيننا.و الصحراء ليست عربية بل امازيغية مغربية الى ان يرث الله الارض و ما عليها.',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:6df0631f9460478e,jai lu qq part que dak 2 dyl croissance ghir mo2amara bach ykhrjo 3la lmghreb ama 7na rah 3ndna 8 ghir l7ssad mabghawch,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:2da203616cd7c08f,"وفقكم الله وأيديكم بنصره""""'",positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:8c5e4c01e1048c31,أين نواب الأمة اللي منحت لهم الاصوات الانتخابية للدفاع على مصالحنا .؟؟؟',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:19fc676bc7c5d5da,hhhhh awdi ila bgah messi aymchi wach khaso hta yt3lm anglais b3d lmrat tanchof li tayty9 bhal ahdchi ghir lhmir hhhh,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a004441e56763b44,اجسادكم على ارض المغرب وعقولكم وبوصلتكم موجهة نحو الشرق',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:458c2a0d6c760382,salam kol arab li br it3rf 3liy mrhba bih fi wtsahp bin veuni pour wtsahp ♥♡♥+2120691088863♥♡♥,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:351dcb5a18935003,fi silsila maghribiya btitza3 firamadan ismha lcouple hiya silsila comidiya bitmawit di7k abtalha kbour andch3aybiya,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:5a345118f0855b41,الموت يُفجع إعلامية مغربية في أقرب الناس إليها',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d8eff47ba8b8ce37,had la can kamla niveau dyalha mzyane,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4543b69a670b937a,صبح من السهل إتهام الناس بالتكفير و الإرهاب كلما خالف أحدا رجال السلطة أو لم يتبع أهواءهم لو كانو يقرؤون كتاب الله لعلموا ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f394ef88c515d47b,رحم الله الفقيد القدافي',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:24b8ff43f6004402,"سي تبون كيخربق. هاجم المغرب وقاطعو وكيضرب فيه فكل مناسبة وكيتاهمو بكاع التهم ودابا قال ليك: كاع الدول العربية غادية تشارك برئيسها فالقمة العربية بالجزائر اي سيدنا حاضر,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:04a37c0062339832,"المحجوب السالك : خاص المحتجزين فتندوف يثورو على الدزاير والمغرب انتصر ديبلوماسيا وضروري فتح حوار مع الرباط,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:956fce780450e0c5,tbarkallah 3lik a khti lvideo kan raw3a lt3,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c686fb9be5693441,rah hada chi maghribi 7alfa f fanana,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:e9467c2738c5c326,الخضر فسوق الجملة عندها اثمنة مناسبة والخضارة هوما لي تايديرو مابغاو',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:8c6953b76b69a2f5,salami haydi ali o saho o diha fi bnt bladak rak mamsawa9ch liha jtm wld bladi,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:fc68c10637251f68,whs sahra imta ghaydowzohalina f 9anat amazighiya,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:22abb9956fbd7934,fkhbark uber mou7al ywsslk fin sakn nta hhh,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:9e774c2bd851beaa,"مهنيي الصطاسيونات كاعيين على الزيادة الصاروخية فثمن المازوط وليصانص: بغينا سياسة جديدة تعاونا لضمان مخزون الأمان من هاد المواد بلا مشاكل,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:5559e4d505b7efd0,اللهم أبطل عينا معجبة نظرت ومابركت، اللهم أبرد حر عين نظرت الى هذا الوجه الجميل ولم تذكر اسمك ',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:dac4fa94171bbc61,hanan matb9aych tbki o 5admi mzian fl eval o ra3andak jamhor kbir bzf o b9ay m3a raphi o ihab haydi saho ali anis,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4041974b53cbbca3,fin akhay zin hanya kayinchi akhbar jdida wala walo,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4791fbffd51709cc,"العافية شعلات فقرية للصيد نواحي الداخلة وجوج بحارة تصابو بحروق خطيرة,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:845ca03b98c7639d,على الاقل حزب بنكيران عطى شوية د الضو للبلاد على غرار الاحزاب اللي فاتو وخصوصا الاصالة والمعاصرة,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:42ba0ecea04b939b,che3ba metliya ghir be españoles subhanallah,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:3f6cd375dcab99b4,ewa sf makin li i7achiha lik yalah jit mn nadour matsawe9 lia 7ad hhhh,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:3ea835dce70b078e,صباحكم ورد و حب و ياسمين',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:72fa886fdf1bcb73,حظ موفق لمنيب,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:baa7514bb8a1df04,huh kun ghir ja maghreb ydir fih shi concert,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4d65c2fc4825127b,"سانشيث غادي يوصل غدا فالعشية ويتلاقى مع الملك ويفطر معاه والجمعة يشوف رئيس الحكومة ويرجع لبلادو وها اللي جايب معاه,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:8f76e59d1f42cddc,لا نريد من بدّلنا',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:2b69a61e210868ed,hhhhhhhhhhhhhhhhhhhhhhh zwina 3andk hadii kighandiro lihaa,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:5cda4a18dd865cc4,kola wehda w minin mdekhla la fibre dyalha,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:55f578d37e1178be,ma3rof bli l compte masro9 plz li dyer follow i3erf bli l compte masroooooooooooooo9,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:2e33bbca2fda5da3,بدع خرافات خزعبلات شركيات رقص شطيح أكل ثم يقولون هذا دين ويجدون الدعم عند وزراة الأوقاف وخاصة عند زعيمهم التوفيق. ....',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c871fb5b47bb2122,ana 3tini ghir nched rwida dial tarek w hania ri7 😂😂,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f8f561fa7264cfde,allah u akbar lah ila ha ila allah ☝🏽️,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1afdacc7a66b4b7e,نحن المغاربة جميعا من يتحمل هذه المشاكل .لأننا نحن من برمي الازبال في الشارع و في أنابيب المياه العادمة ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:e8a8ed9abfa012d3,أحسن دولة كتعامل المغاربة مزيان هي الامارات,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:15d3eb8a71a29d47,"دازت 7 أشهر على توجيهات الملك للحكومة باش دير مخزون استراتيجي للمواد الأساسية.. الحكومة لـ”كود”: صعيب نديرو المخزون فهاد الظروف وخصنا تمويلات ميمكنش نوفروها هاد العام,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f3141f75a2819513,kankhaso idir m3aah shi dwisk dyal shayfeen hhhhh,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:fca13f99ae11693b,جمال الاغنية المصرية وجمال صوت نجوى فاروق المغربية',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:664c06b94f7c4afe,ou hna kanhma9o 3lik ya sultana yali kat9asfi liya lhacharat ghir balfan alah ywaf9ak ghda fli9a2ak fradio 2m thalay frassak,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1a97def15adc8383,bsah lay idomha mhabba whada howa likayfreh wli khlahom momayazin bnisba lia hit ana dima kanhtarem ljazair,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:76c531a3cbd93788,l7ayawan li fia 3la sba w l insan blktba kayt3aych msamplé cirque,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:83418547da097b3e,"النقابات كاعيين على الزيادات فالأسعار.. “السي دي تي”: الحكومة مسؤولة على تعزيز السلم الاجتماعي و”لاسامير” خاصها ترجع للخدمة فأقرب وقت,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:87ae090911eeaa8d,تفو عليكم اوساخ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:97637a6b49b9dfe7,المغرب دولة يحكمها جهلة محتالون فاسدون ويعتقدون ان كل العالم هو كذلك فاتحداكم ان تستمروا في المنع.',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:6c5fdeda94b28c92,wa9ilo 3likom lbent ntoma liklab baghin taklo b3dyatkom khaskom tfahmo 1 lhaja ila t9sam lfans dyalhom 2 olah ladw la9ab,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:31258902aefa0e9a,عليها ملي جاو الناس دكوماناف ا ك ماريت عتاصمو قدام البرلمان عطيتيهوم الهراوة نتينةالمغاربة كاملين هرويتيهوم شي بالغلى شيبالهراوا,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:3b58aca9edd20d08,"ضربة جديدة غادي تزيد تهبل البوليساريو والدزاير.. خارجية إسبانيا نشرات خريطة المغرب كاملة,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:5541c749d6add292,إن لله و إن إليه راجعون...يجب الاستماع لكل من له صلة بسقوط السور. ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:9b3c441f090144e7,لا ديال كابلاج,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c6735b6252b3330d,منيب اولا تستر غير راسها ادا كانت مسلمة اما ادا كانت غير ذلك فالتذهب تترشح عند اخوانها,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b30007ce316ce1e2,ان تمت الانتخبات نزيهة يمكن ان تشكل الحكومة بمفردها العدالة والتنمية,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c389632e55cd384c,rah dazo 9bal manha kano kidiroo l3jab hiya raha 9albha byad w ynia ba3da odaba raha makadir walo rah ghi wa7d lfi2a baghin ghi,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c302f27c209ba0ee,سطايل و أخواتها. كيف لقناة عشوائية أن تنجح ؟ عشوائية في كل شيء. ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:fbf633b6e89250d2,"سانشيث باغي يصنف المحادثات اللي دار مع سيدنا على سبتة ومليلية والحدود البحرية لجزر الكناري ضمن “أسرار الدولة”,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:6f4d5a9eb3d26a08,وحزب العدالة والتنمية حزب المؤسسات حزب ديمقراطي ونحن نفتخر به',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:5bd84eebc7d90030,الحمير كثر في المغرب خاصة لابد من تصديره إلى الصين.. كل المرشحين و النواب و الوزراء و الحزبيين,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:bc8a32d4cceb04b5,dina tatgol l anis darani rajli w l3wja d souka andir lik massage andi lik massage w bien sur blmassria w madathach ta fiha,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:93bb4d540aa40dab,لا فعلا والله بنكيران هو من يستحق التصويت عليه هو دائما مع المواطنين وخصوصا اليتاما,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:778dabcbf39a7d23,bach li jab tasswitt ytssma l maroc w l algerie sawto lih hhhhhhhhhhhhhhhhhhhhhh,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1abf221d286efe1b,da9 da9 ✊✊ ana wrda🌹🌹🌹 mfteha🌸🌸🌺🌺 jayba lik khbar 💌💌💬💬mfreha😉 😍😍😍😍😍😍 kola wre9a 🍃🌿🍀kangol lik fiha je taime❤i love you❤kanbghik o 3wachrek mbroka 🎉 sifetiha l ga3 nas likatbghihom 💏 💑 o ghaykon liya charaf ila kent mnhom💋💋💋💋,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a1b02467b9bfdc96,"أزمة “سامير” حاضرة ففاتح ماي.. فيدرالية اليسار: بغينا هاد اليوم يكون يوم استثنائي للاحتجاج على تعطيل الإنتاج بمصفاة المحمدية وغلاء المعيشة,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:918f07fd2b9312e7,ذه هي البلاد العكار فوق الخنونة ، الفقر ، الجهل، المناكر ، الهشاشة ، الشفرة ، الحكرة، البطالة ،الرشوة ، السرقة، الدعارة، لا بنيات تحتية و لا خدمات في المستوى ، و هم يقتسمون الغلة و الميزانيات فيما بينهم ، لك الله يا وطني!!',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:5d125a841db99f67,ana kbira oula nta rak sghir,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d17c61495ab8dc3e,والطامه ان هده المسلسلات التركيه لا تنجح ولا تشاهد في تركيا وهي مسلسلات لا تعكس حقيقه المجتمع التركي المعروف انه من اكتر المجتمعات في العالم بجرائم الشرف كما ان نسبه العنف ضد التركيات مرتفعه جدا',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b054f40f35c04fc8,: واش حينت هما بهايم كيسحابو غاع خلق ربي بهايم 😡,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4291b452432a4aa4,l9it wa7d sat mrye7 f jerda w kighni zina m3a jouj bnat ys7ablia ghi rje3t l 2013 al9lawi,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:80f0217bf327e132,هههههه حتا أنا كيتزادو وينقصو عندي.,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:beaa4b1e51f51f8e,"بلينكن فرش تبون. الرئيس الجزائري شبع بكى وشكى وكذوب على المغرب ورئيس الدبلوماسية الأمريكية كاع ماتسوق ليه وحطو بوجهو,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:fd32d3f159244c2c,"اسبانيا : 3 ديال الخوت مغاربة وجهاديين تابعين لحزب التحرير الإسلامي كيتحاكمو قدام المحكمة الوطنية,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:98a506778cd59330,المقال لا يعكس الواقع على الإطلاق',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1fea429ec9eb2204,s3datk akhoya mn 2015 wnta f twitter,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:36d6adb5ab39f9c6,"واش لابليكاسيون ديال “طريق الإمبراطوريات” لي دارت وزارة الثقافة عزلات الصحرا على المغرب؟ .. ها الصحيح والفايك,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:05b595adf3c77550,الله الله على مدينتي الغزالة هه',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f1b8b24f9e550886,مبروك علينا فرحتنا لا توصف يا اسود ، دخلتو علينا الفرحة الكبيرة بهذا الانتصار الساحق',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:fdb5e3fed653d0d6,يا للمفاجأة! العنف ينتج عنه المزيد من العنف و الحل هو المزيد من العنف في نظر بعض الناس',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d3968eb329aad66a,diali hadak ana panda rasmi hhhh,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f4c57a0fc9e9551d,"أحكام نافذة فحق ريزو ديال الزطاطة والنصب ففاس.. كيتزعمو رئيس جمعية معروفة فالمدينة هو وخوه,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:78f60462ab60494e,كما سوف يذهب الكثير لتكفيرهم، و لما يحدث ما حدث في سناء من ارهاب و قتل ضد الصوفيين، تجدهم يتباكون و يستعملون التقية و يقولون هذا ارهاب لا علاقة له بالإسلام دين الرحمة و التسامح',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:7f4bfed5b6b22a97,هنا بعض المعلقين وصلت بهم الغباء الى حد تجعله يهاجم النصارى',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a7bb46e736985a5c,ya7liliiii hahaahaha♥ omggg yonghwa won o o o omggg congratzz♥ hehehe,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1202f3865adb36c6,rah galik kayn mihraja daba taytalbo nas b fananin dyalhom dakchi 3lach 9tar7ta mais c bon ana sa7eb kalami w sory,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:78229a03dd811f24,نتي اللي كانية ومكاين ماحسن 😉',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a52cdb324316eff8,ntya b3da la brya la tinifo,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:e61c3ea1625a1284,bsa7aa ftorkom akhiir nhaar f ramdaan ya rbii taghfr lina w tar7amnaa ♥♥♥,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:93bad9e735aab9fe,"قبل فاتح ماي.. وفد حكومي تلاقى مع “السي دي تي” وقدم وعود على مستقبل الحوار الاجتماعي وإرادة الوصول لاتفاق فالقطاع العام والخاص,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:e0124c755d337f75,"البوليس فالمحافظة العقارية بعين الشق. التحقيق فتزوير وثائق 6 گطارات,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:bcb40fa44ea69127,احسنت القول كل من له عقل ناضج يتقن تحليل الامور سوف يعرف ان كل اصلاحات بنكيران في المستوى,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c29c317f6a215f64,lalla 7achaaa 7na louwlin fbzzf dl7wayj zwinin😂😍,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:bd1936da718f83bb,..اللهم رزقنا الصبر كما رزقته عبادك من قبل وأرنا المفسدين و الضالمين منا وفضحهم يا رحمان سبحانك',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:0ad13074551e20d5,"دارتها الفيضانات.. الما تقطع على “سيدي حرازم” و”السخينات” و”لاراديف”: خدامين باش نقادو هاد المشكل,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:3ed564b4c48a4873,يوم ممطر يفضح الكثير من الاختلالات......وليست المرة الاولى....فمتى رحمنا الله بالامطار الا وتظهر عيوب المقاولات في الطرقات بصفة خاصة',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f1b0e363c9b8b2bb,المواطن الفاسد',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:e924977bb44be169,shofi khti ibtissam lhamdoulilah kayna fatina o rahal 3arfin shkaydirooo ogadi ywaslo btissam oana wat9a manhadshi,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:eb6d098b4abece37,sbakh khir hhh twa9eef hna daba kanssawto f murex dor,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d9bbfa778a2b5385,"تقرير رسمي على الحق فالصحة.. بوعياش: فيه ركايز جوهرية لبناء وهندسة استراتيجية وطنية قادرة على ضمان الحق فالصحة لكَاع المواطنين,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4cce714ff2cee9a3,meskina ma3ndhach jomhor dkchi 3lach l7ssed,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:81c54e233cb8da42,عمل رائع بكل المقاييس',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f2b3355632923ecc,انشاء الله يفوز بنكيران,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:e4d923a844724ebd,مدينة العشاق',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:91f2e381414b0c84,كفاكم ضحكا على الذقون،هل النصارى يحتلفون بأعيادنا؟',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:15e11721d036a2fa,انا جد معجبة باغنيك وباحساسك وتواضع والادب ومعجبة بالوالدة وتمثيلها لي نفتخرو فيها الله يخليها لك نشاءالله',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:23bfbcea316343cf,ليس مثل العقول الفارغة التي تدخل للبرلمان متعرف لا الف ولا باء وهمهم النهب والخداع والسرقة',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:58594e2683d170ca,nti makayjik hadchi ta kikon fia jou3,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:3eb91e33f1c5b826,hhhhh ach bik a eman rah saad maghadish itir rah dima taydkhal o dnya machya ghi bnouba mayb9a fik 7al hbibti,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4d00dd8bacf91b76,hya lli 3ebrate mafih maytchaf ce samedi,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b1fb0243a6f9c0b0,rabi ykhalik a zin hadchi machi ghrib 3likom diman wa9fin m3ana,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:26b7ec107d7c0dd5,bnat bladi laywfa9hom homa oulfnana zwina fadwa lmalki ounchaalh tkon hafla najhaa,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:ce29394ac1fe43c5,chapeau javel o maydir liha hakka,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:11a96f4b4a3195bd,hadoke kante khasahome ghir sba bach inodo lihe walakin mzn nite bano 3la ha9i9thome,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:09fdca4d4ee3c666,بجوجهوم زوينين تبارك الله عليهم',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:598822a2e574659f,ouf ouffmshatli ana hhhhktro alia,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b8f86037df105408,ربنا معاكم',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:32dc1900862643c7,ya hbaybi kanbghiwkom bzf ou 5osossane hna l mghrib ou ntouma x factor,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c8244c38c19ba54a,iman fink nti mn hadchi hhhhh,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d9dc6b2b3dfbc30a,ana jit ngoulikoum chnou sabab fdakchi li w93 f tiran,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f030e8cb3e09507e,من هنا جزائرية إلى كل مغاربه دام لمغرب لاهله وناسه وفي كرامة وعز',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:99236a32bb981403,والان اصبحت لا تقدم لنا الا الشطيح والرديح وبرامج ومسلسلات الحب التركي التي افسدة عنا نساءنا وغيرة سلوكهم الى ام الاسوء. اغلقوا هذه القناة ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1982d7dc4515fff0,فحماك لا يباع ♦ مــهما حاولـو سنفديك دائــــما بالأرواح',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:601be360dafe1c03,daba nti katmtli lmghrib bhdrtak moskha dyal chari3 hmdl hanane katmtlni wchamkara fhalk makatmtlnich,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:54e54170a2467250,l jaw skhon li sa7i howa li m9ar9eb,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:da04411243e7748a,rah 3 mlione ouzyada dial nass li chafoh bkito rir ntoma,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:8f0a9f82d98eaed5,ولاتغطية الشمس بالغربال .فاجعة الصويرة تخفي من ورائها ملايين الصحايا من المغاربة الدين يتدورون جوعا.القفة كانت لصالح النساء دون الدكور .انها العنصرية . ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c4f6e8ba628aa82b,اتفق عرب الا يتفقوا اما سياسة فرنسا فهي سياسة فرق تسد الذي اثمرت نتائجها في تفريق دولتين التي من مفروض يجمعهماا تاريخ و لغة مشتكرة وبالتالي فرنسا رابحة مع طرفين وشكرا',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c2a4c0d3632b3a04,asegu3a daba ynodolek jama3at ana anssa7ib ye7eydolek jenssiya khedrawiya hahahah d,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:6b1b1c6f2f10b1c7,"جبهة إنقاذ “لاسامير” للحكومة: راه القضاء صدر أحكام نهائية والمسؤولية الوطنية فمواجهة مشاكل السوق العالمية كتتطلب الرجوع العاجل للإنتاج,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a5331f76bfd3049f,الملاهي والافار والدوران والبنات الزعرات والرجال الزوعر وايضا خرج واحد سرطان',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:bbf5b709caf5cf57,"امباركة بوعيدة: كاين توافق بين مؤسسات الدولة لتطبيق الجهوية المتقدمة على أرض الواقع,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d68bcf71cbc6c274,السلام أنتي شوف تيفي أكبر مونفقين هومة هد صحيفة شوف تيفي ولات مونفيقة',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:6f6d4b548407eea6,chti7 fl biran nas ghar9in f chikat,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:2b9f8cecffa737ad,"خورخي دزكالار: مخطط الحكم الذاتي كيبقى “الحل الوحيد الواقعي” لتسوية خلاف حول الصحراء,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:0221f75443af733b,bach sala m3aya pause majawbch dib f track lkhr comme quoi rah ana m9wd n9al hta f stratégie 😭 ahsen haja w93at l pause hia lbeef dialo m3a babah sinon ghir kay improviser mskin w laho a3lam,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:192616ac8a743861,سنصوت على السي بنكيران إن شاء الله رجل الثقة بامتياز غير كونوا هانين وديما 💡,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:7c63d5d9a5403aa3,شمايت شنو غيعملو بيها فاش غتنفعوم الا ادا فولو على راسم وكتابتلم اكلسو فيها',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:7e95d035ba535215,آلله اكبر آلله اكبر على كل الكفار الفجر و لا د الحرام والخنازير في كل مكانه',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:24e13d94293184bc,عندما يصل الوجد للذروة يصبح للنغم معنى 😊💙🎤🎵🎼🎶 صورة من حفل البارحة maison de la culture el mnouni,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:673ebc68656d18ac,شفت الصحافة الزبل قاليك ساعات رآه 2jour خرجهوم أولد الشعب ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:6515b0b7c406c4e9,حياتي انتي',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:2320680d5d0337fd,كذبتو علينا و حنا صغار ؟؟؟',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:88a7382b84a8ab3e,"اخنوش وزعماء الأغلبية غاضبين على وزراء “السوبرمان” لي ضعاف فالتواصل وكيحتقرو البرلمان وها اول وزيرة تقرعات,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4cc3b11084bb99a3,"وزير الداخلية الإسباني: مشكل صغير كان بين بلادنا والمغرب تحل مؤخرا والحدود ديال سبتة ومليلية غادي يتفتحو فالأيام الجاية,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:ab661cd00aeda51f,"المخزون الاستراتيجي للمواد الأساسية. بايتاس: صعيب نديروه. الاغلبية: خدامين فيه وخاص التسريع فهاد الرؤية الملكية لهاد المشروع,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f7c76f7abaa509b6,"منهم شركات دولية متخصصة فالتنقيب وإنتاج الكَاز.. بنخضرا: شركاء المكتب الوطني للهيدروكاربورات والمعادن غادي يحفرو 27 بير,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:31d275a764114a69,تحية نضالية للأستاذة منيب بالتوفيق إن شاء الله تعالى من أجل التغيير,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f2c389769589816a,"تقرير رسمي.. مساحة كل محابسي فالسجون هي 1,93 متر والمندوبية معولة على بناء حبسات جديدة لمواجهة الاكتظاظ,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:ec443c8262755042,"شخص فمراكش حرق راسو اليوم فالوقت اللي كان كيهضر فالتلفون مع صاحبتو اللي مابغاتش تكمل معاه,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:559de2a08cbd8897,sotak yasalaaaaaaaam kolo ihsaas rak top kolna m3aak okhalik m3a souhaila omadihach flhadra tlhosad ghni liya,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:ec63921bf60d3fbe,chkon li yalah dkhl daba ana wla nta 🤔,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4346e334e00a473e,بوركت يا شيخنا. وجعلك اللهم ذخرا لهذه الأمة. ',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:0f4f40948c065105,سورة يوسف في أعماق قلبي',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:704cd95a673d51bf,لم أرى غباء أكبر من غبائكم',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:996f01ffa6501331,ana bhibak bazaf khalik m3a hanan orak jito m3a ba3dyatkom katham9o raniw lia ornia bjouj bikom bizooooo,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:fbb6159eacd323cb,ihabo hada hisab fans l anis moch anis,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b09cf9bfa050b811,برافو عليك فيديو جميل كجمالك بالتوفيق أختي👌🌷',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f120855d600a6304,يعجبني فيك صدقك وإخلاصك...كنت حكيما في قراراتك وفي البرنامج.',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:68177ecd981430e8,zin chaft klamkk lfayez said fl barnamajj yak nti ba3daa hhhhhhhhhhhhh,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:abba38f509245dfb,من خلال تحركاته هذه احب ان يرفعو اسهم برصته فقط .',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:2807cd2c7f860c79,"القائد الإقليمي بريكات تهز من فاس وخدا منصب جديد فمديرية الأمن العمومي,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d9138ecabd095198,لكدوب مغايديروا والوا بغاو غايوسلوا للبرلمان وترفحوا صافي متقوش فيهم شحال من عام تيكولوا هاد لهدرة ماداروا والو,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4d55f76fbdf0fac2,الف مبروووووك التكي تاكه ظهرة في هذه المبارات',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:aabb6e9bcb36fc9c,chi tacos samuraï ykoun mgeder laykhelik 🔥 tacos de lyon,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:e4892e9925ee23bb,والله يوما ما سوف تلعنون اليوم',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:146afe57ad7fe3b3,حلوة يانجوي',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:ada496a83705ccd1,ana rah 3ssbtoni ma9adyin tjibo l3ab w 3titiwh l les connards d inter,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:2dfcfefdefc34eb3,اخخخخخ اسي بنكيران الله يكون فعوانك منصب رئيس الحكومة ليس بالسهل ',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:cb0e95f21e9a6fc2,plzzzzz diro like lpic dyal betty diro like fhd lien ylhh sa3douna ya 4od4oudyen plz,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f258d8ae1c8f7066,لا يحق له ان يأخد مكان من حارب على اتأهل في أفربقيا',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:5a0b28083e44d806,"تقييد الجمعيات من ولوج القضاء.. جمعيات حماية المال العام لوهبي: استجبتي لضغوط رموز الفساد ولصوص المال العام والبرلمان يتحمل المسؤولية,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:2220b89168b9ba90,odounia lay ssahel 3liha mn kouul 9albi ana mn mohib sawtha,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:52f3a16a43a3a748,9olt ma3lich bnat kighiro mn ba3d laken mni ghira thawel l hasaad o tkhaliha tkharej,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:7bf7787286dedf37,duspatalin 200 mg 9abl akl dogmatil khesha ordenance 7ta hia meziana ba3d akl kayen li ki3emlom b 2 7ta aliviar w sulprid w librax,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c6b6e6abedf7bf13,ibtissam kon kanet dayman kadir retweet lel akhbar dyalo w metasla m3ah kon kan dayman m3aha mzian,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:e80e234f1979e2f2,طريقة توقيع ترامب ابغضتني اكثر و كانه يوجه صفعة الى كل حكام العرب٠',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:86815a9003dbb12c,winouu mon ange aussi kan7ma9o 3lik 😍😘♥ w inchaalah nti dima 🔝🔝,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b4b1e146ceaeebc9,albant sfai lah yahdikom fe7al kif maba9ich mabrich kolchi dyar li 3lih mam9srinch plzz far7o hanan,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d691c075ac544dd5,لا افهم كيف للمغرب من دونه في دول العالم الثالث ان يقبل بهكذا انتحار دولة لديها 40 مليون مواطن نصفهم يعيش على الحد الأدنى للأجور او أقل شعب هو نفسه نصف شبابه يتمنى الهروب من جحيم المخدرات انحراف تشرد في الشوارع و عدم اهتمام دولته والحكرة والإقصاء نسبة الأمية متغشية لا كتابة ولا قراء ولا لغات قلة الوعي لدى كثير ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:279dc3c94b8e1278,اناس اكثريتهم ذوو قلوب غليظة مصفحة لا يفهمون ماهي الانسانية',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:292c33ffd3fae317,mohal ga3 wach khadamin 😨,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:5e822afa1a5968b0,لا حولة و لا قوة الا بالله صورة معبرة عن منجزات الحكومة الحالية,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:3b728f66c7a6fdfd,akidd whna ghadin nb9aww fanz dialkom ila labad kanhma999 3likomm,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:22e7705d7afc6ac1,الأصالة والمعاصرة الرجولة,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:0c25779db0c8fc6d,o mafkhbarkch bli nes dok li tayqolo mghribya rah jaza2iryat ya had chad ya qawm lot,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a32f7cc67f167a60,vite wsel l 200 bashe netsab9u ☺ ☺ ♪♪♪♪♥♪♪♪♪ √,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d364cf289f7cae00,مابقا عندنا مانديروا بهاد الزواج سيرو دبرو على رجال من شي عالم اخر نتوما خاصكوم الجن يتزوجو بيكوم . ',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:79fc46bb0775de00,wach hadi sora jdida,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:5505165c0d7952df,ana 3jbtini bzaf ob4itk tkoni dyali,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:090a528ba12383c1,hhhhhhhhh goli lih w9af 3nd 7dak ana kan7drak 😂,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:ad57a2f394c4af47,انها مساءلة حياة او موة .في بلد لايحترم حقوق الانسان .',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:efc98a658dea1d2e,كم أنت راااائع يا غاتوزو|',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:983d72aa8e61f92f,"تقرير للخارجية الأمريكية : باقي كاين حالات للتعذيب فالمغرب والتحقيقات والمرتكبين ديالها مازال كيفلتو من العقاب,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:22ba63079489f05a,"فأول عملية كبيرة ليها من بعد إحداثها فالناظور.. فرقة مكافحة العصابات طيحات ريزو ديال الحريكَ والاتجار فالبشر – تصاور,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:912f202d6d629bab,فيها خير كاين الراطرباج 😂😂,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d95e2171916c81f5,انا بالنسبة ليا غير كنشوف بنكيران بحال لكنشوف شي حمق وقلبي كايتسد داكشي علاش مغديش نصوت عليه .,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:6d8afc40572a4901,"العنف في المجتمع المغربي ينعكس على """"التشرميل المدرسي""""'",negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d5e62c250862bb71,"الزيادات الصاروخية فثمن المازوط وليصانص.. مجموعة “السي دي تي” لرئيس الحكومة: خاص استئناف تكرير البترول فمصفاة المحمدية فأقرب وقت,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:78b8668ce6c893da,غزالة تبارك الله الله يوفقك',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c4807445b95e5881,nari daghia nkartina hia lblonda hrbaaat dakhli b khit byad ya l9baylya,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:2c6de293778ef392,"مراسلة لفتيت على تضارب المصالح رونات المنتخبين.. رئيس تجمع العاصمة نبه جوج منتخبين قبل ما يجيهم العزل وبرلماني قدم استقالة من جمعية واطار فريضال مبغاش يفهم راسو,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a1777e9747ab43ea,يا ربي صحافة الله يحرقكم',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:df85202e2f2848e1,ghir araw ila baqi kayn mayt2kd,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:bb8eecfd8d424479,mbrouuuuuuk lweld bladi o fakher lmghrib tstahel kol khiiiiiir,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:8ad292f702833552,nnnn mabarch akheti fach kansad ne3wad tayal3o liya directemant aswat maknl9ch fin n3wad n votez,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:500f847eb2c81222,safi sdo l mawdou3 li bgha id3m chi wahd id3mo li mabghach mayjbdo f ta haja khayba,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:cdf03b7874c56d9e,hhhh wa gheda kherej eaynkk mzyan wakha rak liverpooli ya hasra,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:07fbaa9eca4a25a8,منوره نجوي فاروق الله يوفقج يارب',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f0bc3322d9e7b727,شكون غادي يكون هاد الستاتي مفسد في الارض وبغيتي تريكتو تخرج صالحة يمهل ولا يهمل صدق الله العظيم وباقي ماشفتي والو ياموسطاش الكلب',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:6bcf15c50b72366e,m2dounia dyal ain cho9 lmdina hhh,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:6df760bdaf1a91a9,bghit ngoul likoum un truc matfar7ouch bezzaf w ghanfkrkoum apres 😈😈,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c34f68a020864569,"من بعد سنوات دالظلم وتطفل الحقوقيين لي وقفوا ضد تنفيذ حكم قضائي.. ملف “امعيدات” بسطات تنفذ بانزال أمني وكانو اعتقالات وجدارمي تهرس,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d9922871a3bb1699,hanan daba rja3ti kahski thtarmi rafael psk rja3 walad lmaghrib ou kanbghiwah lwahid li ykhaf 3lik,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:51e8c0dbe9906639,أرا ما تزوقو.... نعم لولاية ثانية للبجدي... فلا بديل لحزب العدالة و التنمية لا بديل 👌👌,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b3024a3d4c9e4370,لما تبنى المراحيض والحدائق والملاعب تكون من الطراز الرفيع فيمر منها الهمج المغربي فيسرقون الاقفل والصنابير ويقتلعون الرخام والمقاعد وكل ماهو جميل',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:e2f6cb47363c3906,hhhhhhhhhhhhhhhhhhhhhhhh ana farhanaa mn 2 jawanib hhhhhhhhhhhh,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d7c6d171be3eb1e2,"ضربة صحيحة دارتها “لامارين” فسواحل الجديدة.. مطاردة فلوكات ديال الصيد سالات بحجز أكثر من 12 طن ديال الحشيش وتوقيف 6 أشخاص منهم 3 إسبانيين,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f6187c0605e21f2e,ازولاي يهودي شيء عادي ان يحضر جنازة الرئيس الإسرائيلي السابق لا تخلطو الأمور الشخصية بالسياسة,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:963c5bf6e626bda0,ayéh wlad l7ram ms yla 3ay9o 3lihom ktar wzadoo frxohom man3raf lmohim 7na nsawtoo wndiro li 3lina wsf,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:dc46735e9e92b3a4,3lina o 3lik lalla choumicha,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:e1a90dc7191195a4,bzzaf lla bzzaf neetik 2dh zerri3a bida baraka,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1cde37b478ba7155,tmnaw ou tssnaw 3lam dyalkom ana nb9a fdar n9abl drare ou ndihom ecol 😋🤗😍🤩😘😅,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:5b6f7d769f21982a,"حرمة الله لـ”كَود”: مضامين البلاغ المشترك بين المغرب وإسبانيا مكسب تاريخي فصالح الوحدة الترابية,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:8855d9e9b28a3a98,رغم اني لست عربيا...لكن اول موسيقى استهوتني هي للراحل عبد الحليم رحمه الله',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:27293f5f60a78b1d,انت زوينة بعدي على لسياسة,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:ab94ca4555e038e3,منوووورة😀😊',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:67b87d35404e5d75,و هاد بن عبد الله سكن فالحكومة و فين ما كان شي شفار كيتحالف معاه داكشي علاش تحالف مع بن كيران,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:8235fa7c01e5b597,nzlat tswira f snap dial tbib ana machefthach ghir fans li chafouha w galoha liya,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:7767515a46920035,كل هذه الزوايا أنشأت لتكليخ المغاربة و اعتناء الساهرين عليها وقد أصبح هؤلاء الشيوخ يعتبرون في نظر ومريديهم بمثابة أنبياء ،والزوايا والأضرحة ما هي الا بدع والإسلام بريء منها',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:849a47f8488448bc,mnin ti jib thon,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:5dfcec8da68450ff,كلنا ابن كيران لمتافق معايا يدير جيم',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f0305575002ffc2e,معهم ، وبالتالي فهو فاسد ، لكونه خان الامانة .',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:0e5ff9cbb4da0e69,حسبنا الله و نعم و الوكيل. يا حي يا قيوم برحمتك نستغيث، اصلح حال امورنا كلها و لا تكلنا الى انفسنا طرفة عين ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:3e6c28602e1fd093,golia ghir ana li ma3andi chgol ou safi,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:3334f67ad96b86a4,ana li9tlni had l3am fin makant chi bent lycée ola college t3lmat l twitter tathhel femha 3la hanane o chi klam ri lah yster,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:ae61df6a64c40463,slt ana ibtissam nmoot nmoot 3lik nta o hana o rafayel khti 3anda 6 ans 7afda a4aniik kamlin bn courage,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:7b6b3024e52c9911,"وزير الفلاحة: الشتا اللخرة غادي يكون عندها تأثير على الزراعة,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:ac0fc98bb9df8246,"بحر طنجة لاح صنادق ديال الحشيش والسلطات تحركات بالزربة قبل ما يطيح فيهم بنادم,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a348d174d25000ff,ابن كيران نزل وامطار الخير ستنزل عيد واي عيد!هنبئا للمغاربة وشكرا لحزب العدالة والتنمية كنتم رائعين',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d4cfd6bf79ce8315,لم نرى الا القليل من المشاكل من طرف المهاجرين الافارقة،المشاكل الصعبة و الكبرى ستأتي مستقبلا',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:9ec017b0a24840a2,"الأطباء العامين فالقطاع الخاص لآيت الطالب: ماقابلينش بالمساهمة الخاصة بالانخراط فمؤسسات الضمان الاجتماعي اللي تفرضات علينا,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:71198e15bbf0f8ab,osn hiya 9riban bitiji ala dubai,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:988552a9a649ed87,فضيحة وجراءم في حق الانسان والحيوان والنبات ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b406ba82855bb640,beavo 3lik mohim nta be3da kadir chi 7aja y,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:9474b4fd3ae35809,نتما هما حزب شيطان يا المخنتين العلمانين ديال البام كلكوم فساد شو هتصاور لنشر ضد اسلام و تصاور شراب و الزنا و الفساد سيرو اللّٰه يقطع ليكوم جدر,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:360dbfdc45e23053,حنا ونتوما انشالله,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c9acf01679833d19,المغاربة تجذبهم الأوهام و دنيا و موسيقا ورقص أما حقوق إنسان مجرد كدبة الغرب على العرب فهم يخضعوننا بكلمات ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:6c566f0f9dbe9b64,bginak tstadef ibtissam tiskate f barnamjk rachid chow plizzzzzzzz,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:bb5c013c7c1fefc5,كل الفرق التي دربها فشل معها. اقول لسي زاكي سير ترتاح راك شوهتي .حشم شويا',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:40132ed369081618,sm7i lia 3la liz3aj ila 9lt lik tantmena lik enaja7 enshaa allah ou lkher men 9lbi allah ywf9ak yarab tantmena tjawbeni,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:3d3ac121efcfec61,bla manbda nshkor likom fdakshi li jay inshaalah ghankhalikom ntoma thakmo olahla ihachamna and,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:8c65f1436d466f8e,i love you too babe allahoma 9asse7 wala keddab 3arfni mankhafch 3la macha3irk ngoullik fra raha katkdeb 3,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:18d925f3bb18b424,أضف الى ذلك البرنامجين رشيد شو و كي كنتي كي وليتي يستضيفان أحيانا - أشباه الفنانين- و خلال هذه اللقاءات تسمع كلمات نابية و ساقطة تخدش الحياء و تجعلك تحس نفسك أنك في الشارع و ليس داخل بيتك ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:00d35afdf55cb785,hbibi may3jbkch rask bzaf nisba li jbti 3la dhar mgharba o soukaina raj3a bla jmilak,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a9b6e5960176d248,hiya msafra lamrika hiya w samira o hoda nan 7choma,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:257798f00758e06f,lundi 648 allah yssahl ela ay wahd neyto zewinaa,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:0a8b9711d34b183b,rah ntoma li msalyin katjawbohom khlihom inbhohta i3yaw gha insaw o chms makatghtach b lghorbal,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1dace0493d3bbfc5,ola nta9dha chi fans btissam fa howa hor o ra2yo ygolo machi kulchi ybghiha okhliwna zwinin kanhtarmoha bnt bladna,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:46f3015b02da708e,bghina aghani ta3 bts f radio hta hnayaa ra machi chihga s3iba o aslan maghatnadmoche o howa aslan machorin,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4239b0e7f8c8ae6a,tfouu rah ladarouha bessah le vote pour betty est annulé koun ra wlad l7ram kaydirou haka bach ytlfouna gueness,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c0e5ea0dc072ca7e,دائما يعاب على الحكومات العربية والإسلامية إنصياعها وانبطاحها للدول الغربية',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:547184d2492b8d95,fach kherj howa bqa fya hit kan m3a m3za kon m3a chi 7ed 3adi,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:5ba73cf2b18cf325,من طرف من تمت عرقلتها؟ صوت عليكم الشعب للإصلاح وليس لكي تقول تمت عرقلتها...',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a72e7a97cd5630bb,awediii maywasslk ghir limktab lik khaliha dir mafjahdhaa bghit ana dakdolm likidlam nass ikhrej liha f teriktha,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:7ce003bd5222c8dd,wach darori 5asni nkamal oghniya,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f699e7f2ebba22ab,جميلة. يا نجوى',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f2293a9c6da474d4,"إحالة محامي على النيابة العامة ففاس بسباب تورطو فانتزاع عقار من مولاه,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:2467c2252eba1362,mblociaha mn chhal hadaa okhnezha kiwssalniwalahta darni 3en9i b 3assab dabaa odmo3i f 3iniya,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:2a4e899756007759,الله احميك و يحفظك ويوفقك احياتييييي متخيلش شحال توحشتك كنبغييييييك بزاااف اعمري نشاء الله قريب ترجع لينا حنا كنتسناوك او حنا ديما معاك',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:604937dec6ca536f,الى الملك اللي كيحكم علاش بنفيران متقل الدولة ب 40 وزير و زيادة والله ما عند بوهم علاش احشموا,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1ffd468c48ea71e4,fach katkone jdid f la salle w koulchi ki bda iwerrik chno dire katgoul l koulchi ah w kad7ek f khatrek,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:cd284f9fc3a8f348,"بوليسي تيرا بالقرطاس على شخص نوض روينة بجنوية فحي “معطى الله” فالعيون,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b6d088971173d87f,slt sara 3afak a7biba ana bgit nadkal m3akom frabita na9dar nsa3dkom bkoul jadid betty 7it kanahdar m3a raahal dima,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4c68e6a992a4354a,مقال في غاية الجمال عن فنان الجماهير حليم. شكرا لك هسبريس',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:ff3d2ae4b57277cb,chno lmochkil chekon hadi li belokatha ibtissam,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1d775131536e874a,خاي سعد غي سمحلي الأغنية ناقصة بالمقارنة مع الأغنيات لي فايتين ، المهم لي متافق معايا يبان هنا',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:6dda609433fa0f08,"سكوب. الدكتور التازي كتساين فيه عقوبات حبسية مشددة على حساب التهم اللي موجهة ليه.. عددها 8 وأخطرها الاتجار فالبشر,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1888a6881b812a8b,hadi moghaniya maghribiya 3aycha b tunes oghanit bil7afla ili fiha saad alyoum,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:e856edc2cb17b593,لن ترضى عنا اليهود ولا النصارى حتى نتبع ملتهم يا غبي',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:31a7eeeea19a412f,nn ntoma ktakhdo 9am3 mn jiha akhra ihab tyb w kib9a f sbarto 😂😂😂,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:68f0ab79c454d3e8,baraka 3lik sadamat li kol nhar kayjiwk manzidch 3lik t3ichi ou takhdi ghirha ya makssorat lhawd,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b806a1eafddb2356,"خاص. واش هادشي فخبار الداخلية؟.. رجال سلطة تسترو على خروقات البرلماني الفايق فالتعمير والهريف على أراضي سلالية,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b2eba2d0faddd485,الكابيتانو بالتوفيق عليك',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f40c96a948f3ba29,plz ya fanz khasna nechro lcompte dyal souhila f ga3 les site rah les autre candidats 9rbo ywsslo l3adad dyal les followers li3ndh,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:8f6e27fffbe0928a,had l ost dyalo jabt liya tmam nhar kamlo kansma3 liha ofimma mchit tal9ha hhhhhhhhhh,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f5fc7801c1c635cb,awili achmn hodo222 lbyout fihh chi hodo22,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:bc2cfef36652ea47,"فيديو بانو فيه 4 مثلو حفلة خطوبة بيناتهم كيشجعو فيها على استهلاك المخدرات.. تفيلما فولاد تايمة و مواليه تشدو كلهم – تصويرة,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:eef1da07dec18de7,لقد تم تمييع حقوق الانسان بالمغرب....الانسان يرتكب جرائم خطيرة ويتآمر على النظام ويروع الآمنين.... ولايلعب دور الحية والجمعيات الحقوقية تسانده!!!! ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:be21e1972448f449,هاد الحكومة مانفعتنا فوالو بالعكس ضرتنا وأذاتنا بزاف',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4b52378cad9a5ab9,اكبر بلد مصدر للمخدرات',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:80018e64b74598e7,tat3jbni bzef khdamtk nti o tatjibo les vidéos las9in,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:6fcd333a816f90cf,ouf ba3da machi beurk 😂😂😂,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1c24dfe3d60fdd20,ana kanssaweet lghadaa mn 9biila lt3,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:28629a5cc4264a81,hanane wahla likom mais n3drak akhti ghatkoni ghi chi khaybo3a m9mo3a yalah tiri wdi m3ak bloque,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d86cd7100e256148,stamri 7buba hada howa l2oslob li isal7 bach ndaf3o 3la lmar2a n9admo namadij machi ghir nhadro,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:bd0ff39aead1ef72,twseli b alf khir ahbiba kantnsnawk bfarigh sssabr,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:8fe739db8272e662,ana mghribya o3jbni thshom kaysa3do mn 9lbhom bravo khas kamel nas ikon 3ndha hob lwatan wlmosa3ada fi kol makan fl3alam,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:dc4a9447ffe733f9,لعيب ليس في هذا الشيخ المعتوه الذي لا يفرق بين 25 دجنبر و دجنبر31، العيب في السلطات التي تتركه ينفث سمومه وامراضه النفسية بين المواطنين',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:52d2ae6a75cbdd71,houwa 7ourr ydir lli bgha bfloussou lidée dyali hia l3ibad awla bl khir assalate rah ymken tseliha tta f zen9a walakine bani 3imara dir 9or3a w ferre9ha 3la lmassakine 7sen jwame3 ma 3ta llah ghir houma dik lhedra dyal bghiti y3tihoum lik 😏 no comment,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b9a095b8b8ba17cf,matgolich hakda ihab o hanan bzoujhom mcherfin lmaghrib o lmaghrib ol jazaer wahed,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:fffb2ec33223621f,jamalikk b kel chi ya diva malika b 2akhla2ek w mahabtek love you,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a30c9cd59dda9fac,هاد فرنسيس هوما سباب البلاء؛ استعمروا البلدين الشقيقين و كانو سبب في تخلف أمتهم و الآن يفرقون بينهم يسهرون على عدم التواصل بينهم لأنهم ينعمون و يحققون أرباح اقتصادية هائلة من',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:95ede1964d25b62e,yarbu nmouto 9bl maywliw yghelto f le nom tahuwa,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:2efaa3fc35780795,- هنيئا لكم يا شعب المغرب الحبيب بالفنان الرائع سعد لمجرد',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:375d34355030e3fc,"-عذرا """"""""نيوتن"""""""" : مـــــــــــراكــــش هـــي التـي تجـــذبـــنــا'",positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:99f54bd1015e9249,meziane kolchi hamas kolchi igoul chhal sawt fekra zwina ahbibti,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:ae1e85931c7dd7c0,kol wa7ad baghi inoub 3la ibtissam,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:610aeae643bd697a,الله يعينك على اعدائك يا رب ... فوزك هو فوز الوطن...ان شاء الله فائزون باذن الله...',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d11ffcb994eb1369,3ndha l potentiel walakin lli iw9ef 3la dakchi walou,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:042522a37c4cd8f2,bnat bladi noukhal l nas li ka3rfo samo zin wla samo khayab hhhh khalihoum i3arfoh mhm kibar fananin ma3rfouh,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:791de50c47b86b5d,استبشرنا خيرا و توقعنا انها ستتوقف عن البث . هده قناة لا تستحق الملايير التي ستضخ في صناديقها من الاموال العمومية لانها غير موجهة للشعب إلمغربي. ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:977c17f10d0a3f92,اسمع صوت الشعب : الشعب يقول نعم للدستور',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:e5a78361e7368133,لي مع بنكيران ....ايجي حدايا ...😉,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:15c211b1aeb548ad,"صفقة دراسة لوزارة السياحة. معطيات حصرية جابتها “كود”: ماشي الدولة اللي مخلصة وها مهمة مكاتب الدراسات,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:47ab1a96e4b82d61,فنان عالمي اكيد راح تكون سهرة في،مستوى عالمي موفق اكيد راح تنجح حفلة لانك انت يلي فيها موفق وتكون حفلة ناجحة من نجاح لنجاح باهر يا معلم',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a037799bf235e706,انا مسلمه ومحمد نبيي وافتخر',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b22dfb3ec7437b06,mochkilet hanane ma l fans souhabi li choweh sourtha and sahafa machi ma almgharba hit bezaf makaybriwch ihab,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:dd04e6e5feda57ca,hanane el khader fa9at lokhrin kn7tarmhom kmlin ms da3m fa9at l hanona,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:37a126099d69eae4,hakada hiya abwab al maghreb,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:faa37c7053775b56,هل الشعب كله يكذب وانتم الصادقون يا اطباء???نعم انتم دائما غائبون .وتشتغلون ساعة واحدة في اليوم وحتى تلك الساعة تتعجرفون على المواطن المريض ولا تتركون له حتى المجال للتكلم . ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:cc8e4885eb310e3d,salam labas ana mohamed men maroc momkin skype dyalki merci,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:7096b083e5da68e7,ma9adakch rapha tlawhti l adolph ghi bghiti tcharki ahbiba hadak dari bzaf 3lik mtkhl9 omtrbi,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:72a6b97b8cd9e5c8,بالتوفيق الدائم يارب',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:05147f0432f99a16,خسر الشعب و ربحت فئات',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1172e3adf9a2bcdd,كل نهار وحدا دولة لازم تتدخل تمنع مغربيات من العمل منزلي في دول الخليج غي توصل يحيدو ليها جواز سفر كتبقا فديهم بحال المونيكا لي فدرب عومار يديرو مبغاو,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:5380c985904dc624,laa ghadi ydiro chi mosalsal akhor hit hiya makatjibch dyal colors chofti mbc htat sorat kratika,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:34abc61c4dc0ada5,واش فخبارك بلي شوف تفي هي الوحيدة لكدجيب معلومات قدام بيريمي دايزلهوم تاريخ الصلاحية',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:63eb8e9ecc42a1fa,maghariba yadhabona likali almoslimine bida3oit mortadin mane yorsilhom ila boari tawator hata ana masjon 3inda hada nidam da3ich,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:9c96a2ed9c221f68,bladi ya zine lboldan allah y7afdak lina men tanja lgwira o allah ya7fad lina malikna ya rab lt3,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:aa4ecfdd8b5485e2,"اللي بغا يدخل دبا للمغرب فالباطو خاصو غير الباس فاكسينال أو البي سي إر -وثائق,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:17c4b56f04ff4f0a,لم يقل إلا الحق .. كلنا بنكيران لولاية ثانية ، فإذا كان نيني ومايسة ودوزام والأخبار والصباح والمساء وزنقة 20 وهسبريس ضده ، فكافة الشعب معه !,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c3a2974e810103a7,ماكانتوش كاتسمعو ، دابا غادين تولييو تشوفو ، من بعد غاديين تحسو',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:5ef740dbbdcc2664,"اگنوش لـ”كود”: تصويت 43٪ من الفرنسيين فالمغرب وفيهم مغاربة بجنسية فرنسية يفسر بكون اليسار الراديكالي هو في الاصل يسار اسلامويسراوي,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d6a8efd5135dbe3f,kon makntich m9asha mno madkhlich l3ndo omtchofihch ach jbed😂😂,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:16bafeff33378899,wach a chbab dial el 3alemdu nouveau lazem tdirou un tabac m3a manis in cha allahrabi m3akoum ou yehfadhkoummanisforever,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:0cfadbd3f3aa2256,دابة هاد الشخص الانسان الي بشر و مواطن ماعندوش الحق يتعالج علئ نفقة الدولة-اعطيوه غير حقو من الفوسفاط-اولا خاصو يكون شيخة باش يلقئ الاهتمام,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:bf1786343d4cae6c,hbiba 9o3di dima m3a ihab o souka li yhebouk o b3di 3la dina hadi tnaf9ek walah salami l ahla anis w souka o ihab whanan,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:caf81fac5254db71,.مهمشين لا يهمكم إلى المساعدات الاجتماعية',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1eaa9382c8176e9f,كنتمنى ياخدها بنكيران,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a80cd66d8c4813e2,الله يسعد صباحك',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a7fcdbe71275b4f5,lbnat nechro l aghani d btissam malkom na3sssin,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d79d2e171a21c85d,oui bd mmd 5 kan wahed bjouj drial kaya3tek tiki fih chhal kg,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:fa011e9249a433cd,"التفاصيل كلها على حجز بزاف دالمناجل فأكَادير.. الديستي خدمات على لافير و3 تشدو فيهم طلبة وشيفور طاكسي – تصويرة,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1f681f709922e252,جميع الأحزاب في المغرب مضرة وغير نافعةولكن العاقل يختار الأقل ضرراإذن العدالة والتنمية أقل ضررا بكثير من البامجية,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:867a73baa9f139cf,3la lkhwa lkhawi wli kidir chi haja rah dayrha lhanane machi bach ytchehar kif7al l2okht,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4bd94847c49a356a,"المعبر الحدودي الكَركَرات غادي يرجع يتفتح فوجه المسافرين فهاد التاريخ,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f07f3746cd8ffdd6,l3reb a anyssa ma katjm3hom ghir msayeb wl fadaye7chofi f youtube aktar lvideoat mochahada hoa li mktoba fih fadi7a wa chokran,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:87726af77d3ea98b,بالتوفيق ان شاء الله',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:e163ef7c184945a2,walah hta se3datek akhoya ghir dorouf ms wallah manezgalha,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1d3963cae3f9693c,نبيلة منيب مراة بالف رجل,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:879ae5e0efe7594e,ah ya li knti sahbi f drf nhar wliti 3doya,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:169afaece70d6b15,ياسلام روعه جمبوا مكان اسموا السبع عيون',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a3811bcee4286311,رائعة جدا انتي ورني داركم فين جات',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:387a4a89e257cd32,question khask tjawbi 3lih sa3a youma dakchi li talbbo sahl dakchi 3lach galt lik choufi ys7ab li nty deja member fancafe,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4ff4739e4051b92f,إذا السماء تفخر بوجود النجوم فيها .. فلابد للأرض أن تفخر بوجود محمد السادس عليها',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:87b4ae50dc03f717,5ti nrsl lik emailat bach tsawti 3andi bzzaf,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:85760daa5cf4befb,plz sa3dina b taswit l ibtissam tiskkat,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:607687627e3ee287,جاوبني علي هاد السؤال علاش ما اقتطعش من البرلمانيين و اقتطع غير من الموضفين و ولي تزم و دوي علي راسك,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:2327b43f55e22745,habibti momkin ti3tini hissab carla la2ano mo mhasslah,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:e446d9374af20dc0,khliha 3la tabi3tha hssen makayn lach ntdekhlo fiha,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:861639484aa9e9dc,ولاية تانية ان شاءالله بنكيران,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:05e67b1a588ef9d5,"عذراً """"""""روما"""""""" : كــــل الـــــــــــطــــرق تؤدي إلى بـــــلـــدي'",positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:731c2174bceeb0c9,وينهم هدول تبعين حقوق الطفل والإنسانية والبطيخ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4ce8754ed4d35661,kayna akhoya adil =d y,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:35d3ba15e15b966b,"هادا فينومين صوسيال خصو دراسة ويتلقى ليه حل.. الانتحارات متواصلة فشمال المغرب وآخرها البارح فطنجة دري لاح راسو من السطاح ومات وها التفاصيل,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:68bab8b3d6ef85a0,khalik m3a aniss ali oihab wbaraka mn tbarhich odiha fkhdamtak rak fhamtini,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:59ac159451fae54c,"فضايح “صفقات وزارة الصحة” اللي صيفطات مسؤولين كبار للحبس.. بايتانس: عهد الشعارات تسالا وهادي قناعة,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a8e79d35c0db2017,"فلقاء مع بلينكن.. بوريطة: الحكم الذاتي للصحراء هو الحل الوحيد لي كادعم امريكا ودول أوربية وعربية وافريقيا,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:455e20b6b6aa5b2f,fakhr lmgharba ol3alam rakzi fleval odarbi 3lih bzf bghina la9ab likghni naxid lwatani hit nti lihafdah,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:6aabd5f0af8325d8,رائع جدا تحليلك للولقع المغربي وكذلك العربي ',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:77104849411e7ec7,ويا مساءات الفل والورد ع لكل',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:92512a668f4afa51,hmmmmmm tu corrige jib m3ak chi sendouq dyal lemzah o chi limoune berkani o nemchiw nrerhbouh rah sehraoui,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:e1c5bbfd5a771f1e,ach hadechy wach demain kina chtiiwa wla tele dialii tsetaa,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a5dd42cbd2c47913,ولماذا يجب على الشعب دفع الضريبة لماذا حنى نخلصو الفرق باش الدولة تربحح . الشعب كان خاصو يحس بثمن الفط اللي طاح فالاسواق العالمية مشي يعيش فالكوى,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:64993dee95973240,الله ينصر ملكنا محمد السادس',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:01fc16daca8478da,الله يوفقك يارب لعب صغير عندو مستقبل زاهر مع اي فريق ومع المنتخب',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:539e4949f5b0c601,خربتم البلاد من انتم !!!!',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b54c4d6fd144372f,"بسبب رفضها التصويت لمرشح الأحرار لرئاسة المجلس الاقليمي بايفني..نائبة بلفقيه تبلغات بقرار”التجريد”.. ومصدر لـ”كود”: التحالف الثلاثي فالجهة كيعيش مشاكل ومهدد بالانهيار,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:8c5de2f92b093661,"استنفار فتيفلت بسباب محاولة قتل بيبي فشهرو اللول.. المديرية العامة للأمن الوطني دخلات على الخط وجوج متهمين تشدو,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4befdef8f213c101,الشعب يثق في حكومة بنكيران,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b706f81f5078b760,li maghribi o 3ziza 3lih ibtissam o 3endo nefss 3la bnat blado yedir unfollow l hadak konan f instagram hit zaad fih bazaaf,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:2e419f46e670754d,سنعطي الفرصة للاشتراكي الموحد ..حظ موفق,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d729dd3ed6e4dfa9,follow 👇👇 🎤 🎧nta li bditi🎧 over 3m views👌👌 ⏬⏬,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:33a89440968c3e26,المغرب كلو زين ولكين الغلا والطمع ديار حالي',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:8ca83def1e5f9f7d,oui nas mb9atch ktrfad kolchyi wala tydrob 3la raso mb9ach tyfakro fy akhar non mkayn rhir rassy ya rassyi,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:9d52d2096b7957f5,madiroch kolchi maghribi rah ray7adfo taswit lmohim hya btissam,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b24a9f88d0a18a3a,"البوليساريو كتحذر من استئناف شركة كندية مشاريعها فالصحراء المغربية,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b461165348ab2b51,la derti l mustang ghir lo7i hadi wela diri supra mk4,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:7ca51f23b70a4ffc,لا ثم لا ثم لا لا يجب قبوله ف يالفريق الوطني',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:773addcfec4f0d24,khti meme chose 7na lbasna f sa7ra machi hwa f chamal w la wajda wla casawa kol w toratonana tanhdar 3la modon li f7odod,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a027527aa6089ea9,لم تجد اسمك ؟؟ يعني أنك لم تنجح بكل بساطة !!',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:3c0cdd514b12d82b,خطة الحقد والكراهية لبعضنا بعض هذا سعودى وآخر مريض والآخر انانى وووو الجهل فبراير أمة الجهل وتحيا المرأة العربية',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:917ff53a447feb62,أكلاتهم رائعة. حقا السيفيتشي من أروعها. شعب مضياف و بسيط. تحس و كأنك في بلدك ',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:61aa61901921fc89,mal bety wsh dkshi 3la mamaha,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d5411c6bc0147980,"“موناري” طيحات متهمين عندهم ورشات سرية لتجهيز الـ”گوفاست” باش يهرب الحشيش بين المغرب والصبليون,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:7861ae84a921c90a,والله انا ما اقدر اشوف هاذي قلبي يبكي دم ،،يارب مالهم غيرك احفظهم والله مني قادر',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:04abcf16985356b9,"عاجل. الحكومة زادت فمدة حالة الطوارئ الصحية حتى لـ31 ماي الجاي,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:06113d3240687af0,قناة العمى تيڤي ليس شوف تيڤي قناة العار والكذب وإستحمار الشعب دائما تشعل الفتنة وهذا هو إختصاصها',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:1d618bc8569edd80,شكرا شوف تيفي وشكرا لجميع الاغبياء لي مزال دايرين جيم لصفحتكم',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:71ed4c6d6b4c8d43,أكبر عملية نصب و احتيال في تاريخ البشر. اذا لم تنكشف في العام المقبل فسوف تنكشف لا محالة بعد بضعة سنين و الخاسر الاكبر هي قطعان الشعوب.',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c4891bc4a7b625dd,mgharba dyawna tat3rfo gha ta7tim bazzz malo li wsslo 7ssn manno,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:d608ef5654657299,سيلعنوك أيها الملعون ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:880ab13558f5815d,hada rah kan ou dima ki3ayr bety rah kidir fiha hbl trebah,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4b3e1340fec56d30,: كبرت فهولندا فبلد متفتح كتر من القياس و ألي كل شيء فيه مباح ولي حتى الدعارة فيه تعتبر مهنة..فيه جميع أنواع المخدرات الخمر ال...,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:441865bd23b3fce2,o3lach i9ssiw ibtissam bohedha mn don nass,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:88be8b8031a056e7,تبارك الله عليها باين عليها قلب طيب',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:9eb13a336625f5cd,تحية لامال صقر من الاعماق وأتمنى ان تكوني صقرا وصخرا في جميع المواقف',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:7d9f64c6c0df08ec,na3ssa souhailaa li tale3 3liha l film,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c449c2decd7e2683,السيدة منيب فخر للمغربي الواعي المثقف,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:7534fa9de33f5a74,mcha zaza b9a ghir berrardi donc ghir 1 hhh,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:4e118e8fa31a01e9,إستحالة العودة',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:8b64a27112f04966,هدا الناس كلهم اللي في البام اسمح لي منافقين تابعين غير لفلوس ولخبار في رؤسكم,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:7fd5e389853500c1,selmi 3la amine ila kan,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:698e390fac99e9ad,wahd soaal m3aach adan f casa,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:c86b58f42f066a47,fink a warda min sba7 o ana tan9lb 3alik khasna ndiro chi 7ach,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:5417f7b90709760d,tatbiyno daba toma l3a9din far7o,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:063fd7cf9487c308,يا سبحان الله يا سبحان الله البرلمان المغربي ',negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:05d45fb0c7aa90d8,"وزير النقل: ميمكنش نشرو لوائح المستفيدين من الدعم ديال النقل.. وبرلماني: هيا كاين الخواض وهذا مال عام خصنا نعرفو فين مشا,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:7759975412ed7f4b,ههههه ان كنت تعرف السياسة بن كيران مغديش اصلح ليك فاسد ديال 50 سنة في 5 سنوات راه فضح الاحزاب,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:6d1f233817a2c446,بنكيران سيتصدر الانتخابات,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:31fdcf38f6a064b6,ذاب الثلج من قلبي عند رؤياك',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:e72809139ec63446,ana li b4it n3rf chkon hxa m3ak 3mod wax darori dakhli flhadra dyal nass wasiri 3ad mok tbdlk likoch,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:3122173ee8f1d934,مصر وتونس والجزاءر عندهم غدا وحنا يوم الاثنين بنكيران دار خدمتو هههه صافي غنصوت عليه ههه,positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:7159e7a1bd20381f,فطور مغربي في الطبيعة .. ياسلام',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:f79f60ada3a0ef53,مبروك الفوز مع اني مابعرف الفريق بس بما انك سعيد لفوز هالمنتخب فانا لازم كون سعيدة ',positive,2,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:a7146e37d2070d47,"جنايات فاس رفضات تعطي السراح المؤقت للفايق ولباقي المتهمين اللي معاه,",neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:ace43365fc6176cc,ههههههه تا بنكيران كيتحكم فهدشي هههه شعب مكلخ,negative,0,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:b775766b3ba8c9de,achemn adafir adafir li and rjala li andhom ketar mne diawl l3yalat,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
+afrisenti:ary:dev:7855f32b34389974,waieh bayna ana jabni l9dafi ahhahah hintach kolchi kan tay dwi 3la twitter dik sa3a,neutral,1,afrisenti,dev,darija,nfkc_whitespace_v1
