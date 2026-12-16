@@ -13,7 +13,7 @@ un label de sentiment.
 
 ## Notebook de préparation
 
-Ouvrir [`01_prepare_afrisenti.ipynb`](../../notebooks/01_prepare_afrisenti.ipynb)
+Ouvrir [`preparer_le_corpus_afrisenti.ipynb`](../../notebooks/Data%20Preparation/preparer_le_corpus_afrisenti.ipynb)
 avec Jupyter ou VS Code, puis exécuter les cellules dans l'ordre.
 
 Le notebook :
@@ -55,7 +55,7 @@ Le notebook 01 peut régénérer les fichiers nettoyés à partir des TSV partag
 ## Notebooks d'entraînement Spark ML
 
 Après le démarrage du cluster Docker, ouvrir
-[`02_train_sentiment_spark.ipynb`](../../notebooks/02_train_sentiment_spark.ipynb)
+[`02_train_sentiment_spark.ipynb`](../../notebooks/Machine%20Learning/02_train_sentiment_spark.ipynb)
 avec un kernel PySpark attaché au cluster. Le notebook utilise
 `spark://spark-master:7077` comme master Spark.
 
@@ -66,11 +66,11 @@ sous-dossier `metrics`. Les expériences suivantes conservent leurs modèles
 dans des répertoires datés distincts.
 
 Les expériences améliorées sont dans
-[`03_sentiment_experiments.ipynb`](../../notebooks/03_sentiment_experiments.ipynb).
+[`03_sentiment_experiments.ipynb`](../../notebooks/Machine%20Learning/03_sentiment_experiments.ipynb).
 Elles comparent les n-grammes de mots, les n-grammes de caractères et la
 combinaison des deux avec le macro-F1.
 
-Le notebook [04](../../notebooks/04_sentiment_tfidf_normalized.ipynb) vérifie
+Le notebook [04](../../notebooks/Machine%20Learning/04_sentiment_tfidf_normalized.ipynb) vérifie
 également la lecture des CSV et compare des représentations TF-IDF normalisées.
 Son meilleur score dev masquait un rappel nul des négatifs en écriture latine.
 

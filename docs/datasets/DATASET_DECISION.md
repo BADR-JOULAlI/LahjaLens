@@ -18,7 +18,7 @@ Le choix initial de MAC comme candidat sentiment est remplacé pour le démarrag
 par **AfriSenti, sous-ensemble marocain `ary`**. AfriSenti possède des labels
 humains `negative`, `neutral` et `positive`, des splits officiels et une
 licence CC BY 4.0. Le notebook reproductible est
-[`01_prepare_afrisenti.ipynb`](../../notebooks/01_prepare_afrisenti.ipynb) et son
+[`preparer_le_corpus_afrisenti.ipynb`](../../notebooks/Data%20Preparation/preparer_le_corpus_afrisenti.ipynb) et son
 déroulement est décrit dans
 [`AFRISENTI_PIPELINE.md`](AFRISENTI_PIPELINE.md).
 

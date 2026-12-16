@@ -6,7 +6,7 @@ Le corpus complet de la version utilisée par le projet est suivi directement pa
 
 ## AfriSenti — Maroc (`ary`)
 
-Les splits officiels bruts `train.tsv`, `dev.tsv` et `test.tsv`, leur manifeste, ainsi que les fichiers nettoyés et `audit.json` sont suivis dans le dépôt. Le manifeste indique la licence CC BY 4.0 et contient les URLs, tailles et empreintes des sources. Conserver cette attribution et citer les publications AfriSenti lors de la réutilisation. Le notebook `01_prepare_afrisenti.ipynb` permet de régénérer les fichiers nettoyés depuis les TSV.
+Les splits officiels bruts `train.tsv`, `dev.tsv` et `test.tsv`, leur manifeste, ainsi que les fichiers nettoyés et `audit.json` sont suivis dans le dépôt. Le manifeste indique la licence CC BY 4.0 et contient les URLs, tailles et empreintes des sources. Conserver cette attribution et citer les publications AfriSenti lors de la réutilisation. Le notebook `preparer_le_corpus_afrisenti.ipynb` permet de régénérer les fichiers nettoyés depuis les TSV.
 
 ## MAC
 
@@ -22,8 +22,8 @@ Les fichiers apparaissent ensuite sous `data/raw/mac/source/`, chemin attendu pa
 
 ## Reproduire les données d'entraînement
 
-1. Exécuter `notebooks/01_prepare_afrisenti.ipynb` pour vérifier ou reconstruire les splits nettoyés AfriSenti.
+1. Exécuter `notebooks/Data Preparation/preparer_le_corpus_afrisenti.ipynb` pour vérifier ou reconstruire les splits nettoyés AfriSenti.
 2. Initialiser le sous-module MAC avec la commande ci-dessus.
-3. Exécuter `notebooks/07_mac_multidataset_experiment.ipynb` pour reconstruire les jeux combinés utilisés dans l'expérience E2.
+3. Exécuter `notebooks/Machine Learning/07_mac_multidataset_experiment.ipynb` pour reconstruire les jeux combinés utilisés dans l'expérience E2.
 
 Les Parquet Spark, CRC, prédictions et résultats temporaires par run ne sont pas commités : les notebooks les régénèrent. Cela évite d'ajouter plusieurs copies du même dataset transformé au dépôt.

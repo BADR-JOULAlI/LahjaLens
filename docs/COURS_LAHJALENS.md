@@ -977,7 +977,7 @@ Les fichiers suivants existent sur la branche distante ML examinée pendant le p
 | `src/streaming/kafka_to_hdfs.py` | Lecture Kafka et archivage Bronze |
 | `src/processing/bronze_to_silver.py` | Déduplication vers Silver |
 | `src/processing/silver_to_gold.py` | Calcul des indicateurs |
-| `notebooks/02_train_sentiment_spark.ipynb` | Premier entraînement de sentiment |
+| `notebooks/Machine Learning/02_train_sentiment_spark.ipynb` | Premier entraînement de sentiment |
 
 Lire un fichier d'une branche sans changer la copie de travail :
 

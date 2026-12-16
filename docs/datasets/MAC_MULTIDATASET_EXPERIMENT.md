@@ -2,7 +2,7 @@
 
 ## Exécution de référence
 
-- Notebook : `notebooks/07_mac_multidataset_experiment.ipynb`
+- Notebook : `notebooks/Machine Learning/07_mac_multidataset_experiment.ipynb`
 - Run : `20261115T190123Z_9cb0026f`
 - Application Spark : `app-20261115190128-0005`
 - Cluster : `spark://spark-master:7077`, Spark 3.5.7, réplication HDFS 2
