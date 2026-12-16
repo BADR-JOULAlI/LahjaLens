@@ -176,35 +176,42 @@ def page_explorer() -> None:
     search = st.text_input("Recherche dans le commentaire", placeholder="texte libre")
     page_size = st.selectbox("Lignes par page", [25, 50, 100], index=0)
     page = st.number_input("Page", min_value=1, value=1, step=1)
+    show_text = st.checkbox("Afficher le texte des commentaires", value=False)
+    st.caption("Tableau actualisé toutes les 5 secondes.")
+
     clauses = ["1=1"]
-    query_params: list[Any] = []
+    query_params = list(params)
     if suffix:
         clauses.append(suffix.removeprefix(" WHERE "))
-        query_params.extend(params)
     if search.strip():
         clauses.append("comment_text ILIKE %s")
         query_params.append(f"%{search.strip()}%")
+
     where_sql = " WHERE " + " AND ".join(clauses)
     offset = (int(page) - 1) * int(page_size)
     query_params.extend([int(page_size), offset])
-    data = safe_query(
-        "SELECT event_id, article_id, article_topic, source, comment_text, "
-        "predicted_sentiment AS sentiment, prob_negative, prob_neutral, prob_positive, "
-        "model_version, predicted_at "
-        "FROM lahjalens.v_latest_predictions" + where_sql +
-        " ORDER BY predicted_at DESC, event_id LIMIT %s OFFSET %s",
-        query_params,
-    )
-    show_text = st.checkbox("Afficher le texte des commentaires", value=False)
-    if not show_text and "comment_text" in data:
-        data = data.drop(columns=["comment_text"])
-    st.dataframe(data, use_container_width=True, hide_index=True)
-    st.download_button(
-        "Exporter la page CSV",
-        data.to_csv(index=False).encode("utf-8-sig"),
-        file_name="lahjalens_filtered_predictions.csv",
-        mime="text/csv",
-    )
+
+    @st.fragment(run_every="5s")
+    def refresh_predictions() -> None:
+        data = safe_query(
+            "SELECT event_id, article_id, article_topic, source, comment_text, "
+            "predicted_sentiment AS sentiment, prob_negative, prob_neutral, prob_positive, "
+            "model_version, predicted_at "
+            "FROM lahjalens.v_latest_predictions" + where_sql +
+            " ORDER BY predicted_at DESC, event_id LIMIT %s OFFSET %s",
+            query_params,
+        )
+        if not show_text and "comment_text" in data:
+            data = data.drop(columns=["comment_text"])
+        st.dataframe(data, use_container_width=True, hide_index=True)
+        st.download_button(
+            "Exporter la page CSV",
+            data.to_csv(index=False).encode("utf-8-sig"),
+            file_name="lahjalens_filtered_predictions.csv",
+            mime="text/csv",
+        )
+
+    refresh_predictions()
 
 
 def page_monitoring() -> None:
