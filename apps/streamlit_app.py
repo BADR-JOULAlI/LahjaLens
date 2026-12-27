@@ -14,9 +14,236 @@ import streamlit as st
 
 st.set_page_config(
     page_title="LahjaLens Analytics",
-    page_icon="🔎",
+    page_icon="L",
     layout="wide",
     initial_sidebar_state="expanded",
+)
+
+st.markdown(
+    """
+    <style>
+    :root {
+        --canvas: #F7F7F8;
+        --surface: #FFFFFF;
+        --ink: #18212B;
+        --muted: #5C6875;
+        --line: #D9E0E8;
+        --accent: #002FA7;
+        --negative: #C94C56;
+        --neutral: #D29A32;
+        --positive: #2D8069;
+        --primary-color: #002FA7;
+        --text-color: #18212B;
+        --background-color: #F7F7F8;
+        --secondary-background-color: #FFFFFF;
+    }
+
+    html, body, .stApp, [data-testid="stAppViewContainer"] {
+        background: var(--canvas);
+        color: var(--ink);
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+    [data-testid="stHeader"] { background: rgba(247, 247, 248, 0.94); }
+    [data-testid="stToolbar"], .stDeployButton, footer { display: none !important; }
+    .block-container {
+        max-width: 1380px;
+        padding: 2.1rem 2.8rem 3.5rem;
+    }
+
+    [data-testid="stSidebar"] {
+        background: var(--surface);
+        border-right: 1px solid var(--line);
+    }
+    [data-testid="stSidebar"] > div:first-child { padding: 1.5rem 1rem 2rem; }
+    .sidebar-brand {
+        display: flex;
+        align-items: center;
+        gap: 0.8rem;
+        padding: 0.2rem 0.4rem 1.35rem;
+        margin-bottom: 1rem;
+        border-bottom: 1px solid var(--line);
+    }
+    .brand-mark {
+        display: grid;
+        place-items: center;
+        width: 2.65rem;
+        height: 2.65rem;
+        background: var(--accent);
+        color: white;
+        font-size: 1.35rem;
+        font-weight: 700;
+        letter-spacing: -0.06em;
+    }
+    .brand-copy strong {
+        display: block;
+        color: var(--ink);
+        font-size: 1.08rem;
+        line-height: 1.2;
+        letter-spacing: -0.025em;
+    }
+    .brand-copy span {
+        display: block;
+        margin-top: 0.2rem;
+        color: var(--muted);
+        font-size: 0.78rem;
+    }
+    [data-testid="stSidebar"] [role="radiogroup"] { gap: 0.2rem; }
+    [data-testid="stSidebar"] [role="radiogroup"] label {
+        padding: 0.55rem 0.65rem;
+        border: 1px solid transparent;
+        color: #364351;
+    }
+    [data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {
+        border-color: #DCE5F8;
+        background: #EDF2FC;
+        color: var(--accent);
+        font-weight: 650;
+    }
+    [data-testid="stSidebar"] [data-testid="stWidgetLabel"] p,
+    [data-testid="stSidebar"] [data-testid="stWidgetLabel"] label {
+        color: var(--muted) !important;
+    }
+    [data-testid="stSidebar"] h3 {
+        margin-top: 1.5rem;
+        color: var(--ink);
+        font-size: 0.92rem;
+    }
+
+    .page-heading {
+        display: flex;
+        align-items: stretch;
+        gap: 1.1rem;
+        margin: 0.15rem 0 1.7rem;
+        padding: 0.25rem 0 0.3rem;
+    }
+    .page-heading::before {
+        content: "";
+        display: block;
+        width: 4px;
+        flex: 0 0 4px;
+        background: var(--accent);
+    }
+    .page-heading h1 {
+        margin: 0;
+        color: var(--ink);
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: clamp(1.9rem, 3vw, 2.65rem);
+        font-weight: 700;
+        letter-spacing: -0.045em;
+        line-height: 1.05;
+    }
+    .page-heading p {
+        margin: 0.55rem 0 0;
+        color: var(--muted);
+        font-size: 0.98rem;
+        line-height: 1.45;
+    }
+    .data-note {
+        margin: -0.75rem 0 1.35rem 1.25rem;
+        color: var(--muted);
+        font-size: 0.82rem;
+    }
+    h2, h3 {
+        color: var(--ink);
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        letter-spacing: -0.025em;
+    }
+    h2 { font-size: 1.28rem; }
+    h3 { font-size: 1.06rem; }
+
+    .metric-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.8rem;
+        margin: 1.2rem 0 1.8rem;
+    }
+    .metric-card {
+        min-width: 0;
+        min-height: 6.8rem;
+        padding: 0.95rem 1.05rem;
+        border: 1px solid var(--line);
+        border-top: 3px solid var(--accent);
+        background: var(--surface);
+    }
+    .metric-card span {
+        display: block;
+        color: var(--muted);
+        font-size: 0.81rem;
+        font-weight: 550;
+        line-height: 1.35;
+        overflow-wrap: anywhere;
+    }
+    .metric-card strong {
+        display: block;
+        margin-top: 0.55rem;
+        color: var(--ink);
+        font-size: 1.75rem;
+        font-variant-numeric: tabular-nums;
+        letter-spacing: -0.04em;
+        line-height: 1.05;
+    }
+    [data-testid="stPlotlyChart"], [data-testid="stDataFrame"] {
+        border: 1px solid var(--line);
+        background: var(--surface);
+    }
+    [data-testid="stPlotlyChart"] { padding: 0.35rem 0.55rem; }
+    [data-testid="stDataFrame"] { padding: 0.25rem; }
+    [data-testid="stTextInput"] input {
+        border-color: var(--line) !important;
+        background: var(--surface) !important;
+        color: var(--ink) !important;
+    }
+    [data-testid="stCaptionContainer"] p { color: var(--muted); }
+    [data-testid="stAlert"] {
+        border: 1px solid #DCE5F8 !important;
+        background: #EDF2FC !important;
+        color: var(--ink) !important;
+    }
+    .table-scroll {
+        max-height: 31rem;
+        overflow: auto;
+        border: 1px solid var(--line);
+        background: var(--surface);
+    }
+    table.data-table {
+        width: 100%;
+        border-collapse: collapse;
+        color: var(--ink);
+        font-size: 0.84rem;
+        line-height: 1.45;
+    }
+    .data-table th, .data-table td {
+        padding: 0.65rem 0.75rem;
+        border-bottom: 1px solid var(--line);
+        text-align: left;
+        vertical-align: top;
+    }
+    .data-table th {
+        position: sticky;
+        top: 0;
+        z-index: 1;
+        background: #F0F3F7;
+        color: var(--ink);
+        font-weight: 650;
+        white-space: nowrap;
+    }
+    .data-table td { overflow-wrap: anywhere; }
+    .data-table tbody tr:nth-child(even) { background: #FAFBFC; }
+
+    @media (max-width: 900px) {
+        .block-container { padding: 1.5rem 1.15rem 2.5rem; }
+        .page-heading { margin-bottom: 1.25rem; }
+        .metric-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.65rem; }
+        .metric-card { min-height: 6.1rem; padding: 0.8rem; }
+        .metric-card strong { font-size: 1.5rem; }
+    }
+    @media (max-width: 520px) {
+        .metric-grid { grid-template-columns: 1fr; }
+        .metric-card { min-height: 0; }
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
 )
 
 
@@ -87,63 +314,135 @@ def _filtered_query(base_sql: str, suffix: str, params: Sequence[Any]) -> pd.Dat
     return safe_query(base_sql + suffix, params)
 
 
-def render_header() -> None:
-    st.title("LahjaLens Analytics")
-    st.caption(
-        "Analyse descriptive des prédictions E2 sur Hespress — les sentiments affichés sont des sorties de modèle, pas des annotations humaines."
+def render_brand() -> None:
+    """Show the product identity above the sidebar navigation."""
+    st.sidebar.markdown(
+        """
+        <div class="sidebar-brand">
+            <div class="brand-mark">L</div>
+            <div class="brand-copy">
+                <strong>LahjaLens</strong>
+                <span>Analyse des commentaires</span>
+            </div>
+        </div>
+        """,
+        unsafe_allow_html=True,
     )
+
+
+def render_header(title: str, description: str) -> None:
+    """Render a consistent page heading and explain the status of predictions."""
+    st.markdown(
+        f"""
+        <div class="page-heading">
+            <div>
+                <h1>{title}</h1>
+                <p>{description}</p>
+            </div>
+        </div>
+        <p class="data-note">Les sentiments affichés sont des prédictions E2, pas des annotations humaines.</p>
+        """,
+        unsafe_allow_html=True,
+    )
+
+
+def styled_chart(figure: Any, height: int = 380) -> None:
+    """Apply the dashboard's chart typography, grid and spacing consistently."""
+    figure.update_layout(
+        template="plotly_white",
+        height=height,
+        font={"family": "Helvetica Neue, Helvetica, Arial, sans-serif", "size": 13, "color": "#26323F"},
+        paper_bgcolor="rgba(255,255,255,0)",
+        plot_bgcolor="rgba(255,255,255,0)",
+        margin={"l": 24, "r": 24, "t": 24, "b": 28},
+        legend={"orientation": "h", "yanchor": "bottom", "y": 1.02, "x": 0, "title": {"text": ""}},
+        hoverlabel={"bgcolor": "#18212B", "font": {"color": "#FFFFFF"}},
+    )
+    figure.update_xaxes(gridcolor="#E7EBF0", zeroline=False, title=None)
+    figure.update_yaxes(gridcolor="#E7EBF0", zeroline=False, title=None)
+    st.plotly_chart(
+        figure,
+        use_container_width=True,
+        theme=None,
+        config={"displayModeBar": False, "responsive": True},
+    )
+
+
+def render_metric_grid(cards: Sequence[tuple[str, int]]) -> None:
+    """Render responsive KPI tiles with readable labels on narrow screens."""
+    tiles = "".join(
+        f'<div class="metric-card"><span>{label}</span><strong>{value:,}</strong></div>'
+        for label, value in cards
+    )
+    st.markdown(f'<div class="metric-grid">{tiles}</div>', unsafe_allow_html=True)
+
+
+def render_table(data: pd.DataFrame, *, hide_index: bool = True) -> None:
+    """Render a compact, scrollable HTML table using the dashboard's light palette."""
+    table_html = data.to_html(
+        index=not hide_index,
+        border=0,
+        classes="data-table",
+        escape=True,
+    )
+    st.markdown(f'<div class="table-scroll">{table_html}</div>', unsafe_allow_html=True)
 
 
 def page_overview() -> None:
-    render_header()
+    render_header("Vue d’ensemble", "Répartition des prédictions de sentiment et volumes par rubrique.")
     overview = safe_query("SELECT * FROM lahjalens.v_overview").iloc[0]
-    columns = st.columns(6)
     cards = (
         ("Commentaires analysés", int(overview.comments_analyzed)),
-        ("Prédits positifs", int(overview.positive_predictions)),
-        ("Prédits négatifs", int(overview.negative_predictions)),
-        ("Prédits neutres", int(overview.neutral_predictions)),
-        ("Catégories", int(overview.categories_covered)),
-        ("Versions modèle", int(overview.model_versions)),
+        ("Prédictions positives", int(overview.positive_predictions)),
+        ("Prédictions négatives", int(overview.negative_predictions)),
+        ("Prédictions neutres", int(overview.neutral_predictions)),
+        ("Rubriques", int(overview.categories_covered)),
+        ("Versions du modèle", int(overview.model_versions)),
     )
-    for column, (label, value) in zip(columns, cards):
-        column.metric(label, f"{value:,}")
+    render_metric_grid(cards)
 
-    left, right = st.columns(2)
     distribution = safe_query("SELECT * FROM lahjalens.v_sentiment_distribution")
-    with left:
-        st.subheader("Répartition globale")
-        if distribution.empty:
-            st.info("Aucune prédiction disponible.")
-        else:
-            st.plotly_chart(
-                px.pie(
-                    distribution,
-                    names="sentiment",
-                    values="rows",
-                    color="sentiment",
-                    color_discrete_map={
-                        "negative": "#e45756", "neutral": "#7b8794", "positive": "#2ca58d"
-                    },
-                ),
-                use_container_width=True,
-            )
-    with right:
-        topic = safe_query(
-            "SELECT article_topic, COUNT(*) AS rows "
-            "FROM lahjalens.v_latest_predictions GROUP BY article_topic ORDER BY rows DESC"
+    st.subheader("Répartition globale")
+    if distribution.empty:
+        st.info("Aucune prédiction disponible.")
+    else:
+        pie = px.pie(
+            distribution,
+            names="sentiment",
+            values="rows",
+            hole=0.58,
+            color="sentiment",
+            color_discrete_map={
+                "negative": "#C94C56", "neutral": "#D29A32", "positive": "#2D8069"
+            },
+            labels={"sentiment": "Sentiment prédit", "rows": "Commentaires"},
         )
-        st.subheader("Volumes par catégorie")
-        st.plotly_chart(px.bar(topic, x="article_topic", y="rows"), use_container_width=True)
+        pie.update_traces(textposition="inside", textinfo="percent", insidetextfont={"color": "white"})
+        styled_chart(pie, height=330)
+
+    topic = safe_query(
+        "SELECT article_topic, COUNT(*) AS rows "
+        "FROM lahjalens.v_latest_predictions GROUP BY article_topic ORDER BY rows DESC"
+    )
+    st.subheader("Volumes par rubrique")
+    bars = px.bar(
+        topic.sort_values("rows", ascending=True),
+        x="rows",
+        y="article_topic",
+        orientation="h",
+        labels={"article_topic": "Rubrique de l’article", "rows": "Commentaires"},
+        color_discrete_sequence=["#002FA7"],
+    )
+    bars.update_yaxes(autorange="reversed", showgrid=False)
+    styled_chart(bars, height=360)
 
     st.info(
-        "Les catégories affichées sont les catégories des articles Hespress. "
-        "Elles ne constituent pas une détection automatique de thèmes dans le texte des commentaires."
+        "Les rubriques sont celles des articles Hespress; elles ne représentent pas des thèmes extraits des commentaires."
     )
 
 
 def page_sentiment() -> None:
-    render_header()
+    render_header("Sentiments par rubrique", "Comparer les prédictions E2 selon la rubrique et la source.")
     suffix, params = _filters()
     base = (
         "SELECT article_topic, source, predicted_sentiment AS sentiment, COUNT(*) AS rows "
@@ -157,21 +456,34 @@ def page_sentiment() -> None:
     if data.empty:
         st.info("Aucune donnée pour ces filtres.")
         return
-    left, right = st.columns(2)
-    with left:
-        st.subheader("Sentiments par catégorie")
-        st.plotly_chart(
-            px.bar(data, x="article_topic", y="rows", color="sentiment", barmode="group"),
-            use_container_width=True,
-        )
-    with right:
-        st.subheader("Tableau catégorie × sentiment")
-        pivot = data.pivot_table(index="article_topic", columns="sentiment", values="rows", fill_value=0)
-        st.dataframe(pivot, use_container_width=True)
+    st.subheader("Commentaires par sentiment prédit")
+    bars = px.bar(
+        data,
+        y="article_topic",
+        x="rows",
+        color="sentiment",
+        orientation="h",
+        barmode="stack",
+        labels={
+            "article_topic": "Rubrique de l’article",
+            "rows": "Commentaires",
+            "sentiment": "Sentiment prédit",
+            "source": "Source",
+        },
+        color_discrete_map={
+            "negative": "#C94C56", "neutral": "#D29A32", "positive": "#2D8069"
+        },
+    )
+    bars.update_yaxes(autorange="reversed", showgrid=False)
+    styled_chart(bars, height=400)
+
+    st.subheader("Détail par rubrique")
+    pivot = data.pivot_table(index="article_topic", columns="sentiment", values="rows", fill_value=0)
+    render_table(pivot, hide_index=False)
 
 
 def page_explorer() -> None:
-    render_header()
+    render_header("Explorer les commentaires", "Rechercher un commentaire et consulter ses prédictions et métadonnées.")
     suffix, params = _filters()
     search = st.text_input("Recherche dans le commentaire", placeholder="texte libre")
     page_size = st.selectbox("Lignes par page", [25, 50, 100], index=0)
@@ -203,7 +515,7 @@ def page_explorer() -> None:
         )
         if not show_text and "comment_text" in data:
             data = data.drop(columns=["comment_text"])
-        st.dataframe(data, use_container_width=True, hide_index=True)
+        render_table(data)
         st.download_button(
             "Exporter la page CSV",
             data.to_csv(index=False).encode("utf-8-sig"),
@@ -215,10 +527,10 @@ def page_explorer() -> None:
 
 
 def page_monitoring() -> None:
-    render_header()
+    render_header("Suivi du modèle", "Runs d’inférence, versions utilisées et volumes chargés.")
     st.subheader("Runs d'inférence")
     runs = safe_query("SELECT * FROM lahjalens.v_model_runs")
-    st.dataframe(runs, use_container_width=True, hide_index=True)
+    render_table(runs)
     st.caption(
         "Les performances AfriSenti/MAC doivent être consultées dans les rapports d'évaluation vérifiés. "
         "Elles ne sont pas présentées comme des scores Hespress."
@@ -226,30 +538,31 @@ def page_monitoring() -> None:
 
 
 def page_quality() -> None:
-    render_header()
+    render_header("Qualité des données", "Contrôles sur les commentaires, les articles et les scores enregistrés.")
     st.subheader("Contrôles de qualité des données chargées")
     quality = safe_query("SELECT * FROM lahjalens.v_data_quality ORDER BY check_name")
-    st.dataframe(quality, use_container_width=True, hide_index=True)
+    render_table(quality)
     runs = safe_query(
         "SELECT run_id, status, completed_at, row_count FROM lahjalens.inference_runs "
         "ORDER BY started_at DESC LIMIT 10"
     )
     st.subheader("Dernières exécutions")
-    st.dataframe(runs, use_container_width=True, hide_index=True)
+    render_table(runs)
 
 
 def main() -> None:
+    render_brand()
     page = st.sidebar.radio(
         "Navigation",
-        ["Overview", "Sentiment Analysis", "Data Explorer", "Model Monitoring", "Data Quality"],
+        ["Vue d’ensemble", "Sentiments", "Explorer", "Suivi du modèle", "Qualité des données"],
     )
-    if page == "Overview":
+    if page == "Vue d’ensemble":
         page_overview()
-    elif page == "Sentiment Analysis":
+    elif page == "Sentiments":
         page_sentiment()
-    elif page == "Data Explorer":
+    elif page == "Explorer":
         page_explorer()
-    elif page == "Model Monitoring":
+    elif page == "Suivi du modèle":
         page_monitoring()
     else:
         page_quality()
